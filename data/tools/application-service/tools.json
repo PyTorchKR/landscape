@@ -18,19 +18,19 @@
         "chains"
       ],
       "meta": {
-        "stars": 150603,
-        "lastUpdated": "2026-12-10T07:00:55Z",
-        "fetchedAt": "2026-12-10T07:15:46.316Z",
-        "forks": 25260,
-        "lastCommit": "2026-12-09T21:24:47Z",
-        "watchers": 941,
-        "openIssues": 823,
+        "stars": 150637,
+        "lastUpdated": "2026-12-11T08:31:03Z",
+        "fetchedAt": "2026-12-11T08:47:28.891Z",
+        "forks": 25271,
+        "lastCommit": "2026-12-11T08:12:47Z",
+        "watchers": 936,
+        "openIssues": 821,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2022-10-17T02:58:36Z",
-        "lastFetchAttempt": "2026-12-10T07:15:45.954Z"
+        "lastFetchAttempt": "2026-12-11T08:47:28.547Z"
       }
     },
     {
@@ -51,19 +51,19 @@
         "agents"
       ],
       "meta": {
-        "stars": 53201,
-        "lastUpdated": "2026-12-10T06:59:37Z",
-        "fetchedAt": "2026-12-10T07:15:46.685Z",
-        "forks": 8774,
+        "stars": 53213,
+        "lastUpdated": "2026-12-11T08:38:49Z",
+        "fetchedAt": "2026-12-11T08:47:29.338Z",
+        "forks": 8784,
         "lastCommit": "2026-12-08T21:27:34Z",
-        "watchers": 300,
-        "openIssues": 1765,
+        "watchers": 298,
+        "openIssues": 1763,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-11-02T04:24:54Z",
-        "lastFetchAttempt": "2026-12-10T07:15:46.433Z"
+        "lastFetchAttempt": "2026-12-11T08:47:29.005Z"
       }
     },
     {
@@ -85,8 +85,8 @@
       "meta": {
         "stars": 21413,
         "lastUpdated": "2026-12-09T16:26:30Z",
-        "fetchedAt": "2026-12-10T07:15:47.030Z",
-        "forks": 4903,
+        "fetchedAt": "2026-12-11T08:47:29.746Z",
+        "forks": 4904,
         "lastCommit": "2026-07-24T07:39:04Z",
         "watchers": 349,
         "openIssues": 162,
@@ -95,7 +95,7 @@
         "disabled": false,
         "defaultBranch": "3.6.x",
         "createdAt": "2016-10-14T12:27:49Z",
-        "lastFetchAttempt": "2026-12-10T07:15:46.786Z"
+        "lastFetchAttempt": "2026-12-11T08:47:29.438Z"
       }
     },
     {
@@ -116,18 +116,18 @@
       ],
       "meta": {
         "stars": 61986,
-        "lastUpdated": "2026-12-10T03:27:05Z",
-        "fetchedAt": "2026-12-10T07:15:47.408Z",
-        "forks": 9458,
+        "lastUpdated": "2026-12-11T07:53:04Z",
+        "fetchedAt": "2026-12-11T08:47:30.090Z",
+        "forks": 9459,
         "lastCommit": "2026-11-12T10:19:36Z",
-        "watchers": 541,
+        "watchers": 537,
         "openIssues": 1174,
         "language": "Python",
         "archived": true,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-08-18T11:43:45Z",
-        "lastFetchAttempt": "2026-12-10T07:15:47.130Z"
+        "lastFetchAttempt": "2026-12-11T08:47:29.846Z"
       }
     },
     {
@@ -147,19 +147,19 @@
         "orchestration"
       ],
       "meta": {
-        "stars": 61673,
-        "lastUpdated": "2026-12-10T07:04:12Z",
-        "fetchedAt": "2026-12-10T07:15:47.779Z",
-        "forks": 9451,
-        "lastCommit": "2026-12-10T07:04:38Z",
+        "stars": 61729,
+        "lastUpdated": "2026-12-11T08:17:24Z",
+        "fetchedAt": "2026-12-11T08:47:30.453Z",
+        "forks": 9477,
+        "lastCommit": "2026-12-11T08:42:04Z",
         "watchers": 395,
-        "openIssues": 1467,
+        "openIssues": 1460,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-10-27T03:26:59Z",
-        "lastFetchAttempt": "2026-12-10T07:15:47.509Z"
+        "lastFetchAttempt": "2026-12-11T08:47:30.191Z"
       }
     },
     {
@@ -179,19 +179,19 @@
         "framework"
       ],
       "meta": {
-        "stars": 43447,
-        "lastUpdated": "2026-12-10T05:30:57Z",
-        "fetchedAt": "2026-12-10T07:15:48.123Z",
-        "forks": 6429,
-        "lastCommit": "2026-12-10T07:15:40Z",
+        "stars": 43464,
+        "lastUpdated": "2026-12-11T08:46:27Z",
+        "fetchedAt": "2026-12-11T08:47:30.805Z",
+        "forks": 6441,
+        "lastCommit": "2026-12-11T08:46:29Z",
         "watchers": 237,
-        "openIssues": 2074,
+        "openIssues": 2096,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-05-04T15:23:02Z",
-        "lastFetchAttempt": "2026-12-10T07:15:47.880Z"
+        "lastFetchAttempt": "2026-12-11T08:47:30.553Z"
       }
     },
     {
@@ -212,19 +212,19 @@
         "agent"
       ],
       "meta": {
-        "stars": 162764,
-        "lastUpdated": "2026-12-10T07:09:54Z",
-        "fetchedAt": "2026-12-10T07:15:48.467Z",
-        "forks": 25740,
-        "lastCommit": "2026-12-10T07:07:55Z",
-        "watchers": 857,
-        "openIssues": 1487,
+        "stars": 162835,
+        "lastUpdated": "2026-12-11T08:44:51Z",
+        "fetchedAt": "2026-12-11T08:47:31.132Z",
+        "forks": 25758,
+        "lastCommit": "2026-12-11T08:41:39Z",
+        "watchers": 852,
+        "openIssues": 1456,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-04-12T07:40:24Z",
-        "lastFetchAttempt": "2026-12-10T07:15:48.223Z"
+        "lastFetchAttempt": "2026-12-11T08:47:30.905Z"
       }
     },
     {
@@ -244,9 +244,9 @@
         "generative-ai"
       ],
       "meta": {
-        "stars": 73620,
-        "lastUpdated": "2026-12-10T04:23:26Z",
-        "fetchedAt": "2026-12-10T07:15:48.772Z",
+        "stars": 73624,
+        "lastUpdated": "2026-12-11T05:50:22Z",
+        "fetchedAt": "2026-12-11T08:47:31.483Z",
         "forks": 10594,
         "lastCommit": "2024-06-18T01:53:49Z",
         "watchers": 566,
@@ -256,7 +256,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-08-10T14:36:44Z",
-        "lastFetchAttempt": "2026-12-10T07:15:48.567Z"
+        "lastFetchAttempt": "2026-12-11T08:47:31.233Z"
       }
     },
     {
@@ -277,19 +277,19 @@
         "nodes"
       ],
       "meta": {
-        "stars": 150710,
-        "lastUpdated": "2026-12-10T07:13:09Z",
-        "fetchedAt": "2026-12-10T07:15:49.156Z",
-        "forks": 18064,
-        "lastCommit": "2026-12-10T05:39:08Z",
-        "watchers": 882,
-        "openIssues": 5801,
+        "stars": 150852,
+        "lastUpdated": "2026-12-11T08:42:39Z",
+        "fetchedAt": "2026-12-11T08:47:31.835Z",
+        "forks": 18091,
+        "lastCommit": "2026-12-11T06:25:51Z",
+        "watchers": 880,
+        "openIssues": 5808,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2023-01-17T03:15:56Z",
-        "lastFetchAttempt": "2026-12-10T07:15:48.872Z"
+        "lastFetchAttempt": "2026-12-11T08:47:31.583Z"
       }
     },
     {
@@ -309,19 +309,19 @@
         "declarative"
       ],
       "meta": {
-        "stars": 39461,
-        "lastUpdated": "2026-12-10T05:36:34Z",
-        "fetchedAt": "2026-12-10T07:15:49.504Z",
-        "forks": 3601,
-        "lastCommit": "2026-12-09T14:15:03Z",
+        "stars": 39486,
+        "lastUpdated": "2026-12-11T07:24:47Z",
+        "fetchedAt": "2026-12-11T08:47:32.183Z",
+        "forks": 3612,
+        "lastCommit": "2026-12-11T06:17:32Z",
         "watchers": 216,
-        "openIssues": 905,
+        "openIssues": 922,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-01-09T21:01:51Z",
-        "lastFetchAttempt": "2026-12-10T07:15:49.256Z"
+        "lastFetchAttempt": "2026-12-11T08:47:31.935Z"
       }
     },
     {
@@ -342,19 +342,19 @@
         "huggingface"
       ],
       "meta": {
-        "stars": 44273,
-        "lastUpdated": "2026-12-10T06:23:24Z",
-        "fetchedAt": "2026-12-10T07:15:49.865Z",
-        "forks": 3711,
-        "lastCommit": "2026-12-10T04:38:40Z",
-        "watchers": 225,
-        "openIssues": 125,
+        "stars": 44281,
+        "lastUpdated": "2026-12-11T08:21:52Z",
+        "fetchedAt": "2026-12-11T08:47:32.525Z",
+        "forks": 3707,
+        "lastCommit": "2026-12-11T08:44:51Z",
+        "watchers": 221,
+        "openIssues": 130,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2018-12-19T08:24:04Z",
-        "lastFetchAttempt": "2026-12-10T07:15:49.604Z"
+        "lastFetchAttempt": "2026-12-11T08:47:32.283Z"
       }
     },
     {
@@ -374,19 +374,19 @@
         "dashboard"
       ],
       "meta": {
-        "stars": 46709,
-        "lastUpdated": "2026-12-10T06:26:35Z",
-        "fetchedAt": "2026-12-10T07:15:50.203Z",
-        "forks": 4477,
-        "lastCommit": "2026-12-10T06:06:09Z",
-        "watchers": 360,
-        "openIssues": 1225,
+        "stars": 46720,
+        "lastUpdated": "2026-12-11T08:25:24Z",
+        "fetchedAt": "2026-12-11T08:47:32.856Z",
+        "forks": 4472,
+        "lastCommit": "2026-12-11T04:37:45Z",
+        "watchers": 355,
+        "openIssues": 1221,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "develop",
         "createdAt": "2019-08-24T00:14:52Z",
-        "lastFetchAttempt": "2026-12-10T07:15:49.965Z"
+        "lastFetchAttempt": "2026-12-11T08:47:32.625Z"
       }
     },
     {
@@ -406,10 +406,10 @@
         "ui"
       ],
       "meta": {
-        "stars": 12493,
-        "lastUpdated": "2026-12-10T02:44:40Z",
-        "fetchedAt": "2026-12-10T07:15:50.507Z",
-        "forks": 1776,
+        "stars": 12494,
+        "lastUpdated": "2026-12-11T03:09:48Z",
+        "fetchedAt": "2026-12-11T08:47:33.166Z",
+        "forks": 1775,
         "lastCommit": "2026-09-18T15:52:07Z",
         "watchers": 58,
         "openIssues": 159,
@@ -418,7 +418,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-03-14T16:54:04Z",
-        "lastFetchAttempt": "2026-12-10T07:15:50.303Z"
+        "lastFetchAttempt": "2026-12-11T08:47:32.956Z"
       }
     },
     {
@@ -439,19 +439,19 @@
         "chat"
       ],
       "meta": {
-        "stars": 160686,
-        "lastUpdated": "2026-12-10T06:56:19Z",
-        "fetchedAt": "2026-12-10T07:15:50.859Z",
-        "forks": 23301,
-        "lastCommit": "2026-12-10T02:33:18Z",
+        "stars": 160781,
+        "lastUpdated": "2026-12-11T08:42:44Z",
+        "fetchedAt": "2026-12-11T08:47:33.534Z",
+        "forks": 23314,
+        "lastCommit": "2026-12-10T19:24:25Z",
         "watchers": 683,
-        "openIssues": 233,
+        "openIssues": 242,
         "language": "Svelte",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-10-06T22:08:27Z",
-        "lastFetchAttempt": "2026-12-10T07:15:50.608Z"
+        "lastFetchAttempt": "2026-12-11T08:47:33.266Z"
       }
     },
     {
@@ -472,19 +472,19 @@
         "self-hosted"
       ],
       "meta": {
-        "stars": 86567,
-        "lastUpdated": "2026-12-10T06:20:36Z",
-        "fetchedAt": "2026-12-10T07:15:51.193Z",
-        "forks": 16427,
-        "lastCommit": "2026-12-10T06:51:53Z",
-        "watchers": 319,
-        "openIssues": 1418,
+        "stars": 86595,
+        "lastUpdated": "2026-12-11T08:15:17Z",
+        "fetchedAt": "2026-12-11T08:47:33.852Z",
+        "forks": 16423,
+        "lastCommit": "2026-12-11T08:46:53Z",
+        "watchers": 316,
+        "openIssues": 1422,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "canary",
         "createdAt": "2023-05-21T07:19:12Z",
-        "lastFetchAttempt": "2026-12-10T07:15:50.960Z"
+        "lastFetchAttempt": "2026-12-11T08:47:33.634Z"
       }
     },
     {
@@ -507,19 +507,19 @@
         "dotnet"
       ],
       "meta": {
-        "stars": 269,
-        "lastUpdated": "2026-12-10T07:10:11Z",
-        "fetchedAt": "2026-12-10T07:15:51.571Z",
-        "forks": 2682,
-        "lastCommit": "2026-12-09T23:50:17Z",
-        "watchers": 4,
-        "openIssues": 873,
+        "stars": 285,
+        "lastUpdated": "2026-12-11T08:38:52Z",
+        "fetchedAt": "2026-12-11T08:47:34.193Z",
+        "forks": 2684,
+        "lastCommit": "2026-12-11T08:31:58Z",
+        "watchers": 6,
+        "openIssues": 881,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-04-28T19:40:42Z",
-        "lastFetchAttempt": "2026-12-10T07:15:51.293Z"
+        "lastFetchAttempt": "2026-12-11T08:47:33.952Z"
       }
     },
     {
@@ -541,19 +541,19 @@
         "pytorch"
       ],
       "meta": {
-        "stars": 35082,
-        "lastUpdated": "2026-12-10T07:10:24Z",
-        "fetchedAt": "2026-12-10T07:15:51.924Z",
-        "forks": 7560,
-        "lastCommit": "2026-12-09T18:08:48Z",
-        "watchers": 240,
-        "openIssues": 1716,
+        "stars": 35085,
+        "lastUpdated": "2026-12-11T08:16:29Z",
+        "fetchedAt": "2026-12-11T08:47:34.560Z",
+        "forks": 7561,
+        "lastCommit": "2026-12-11T02:46:39Z",
+        "watchers": 236,
+        "openIssues": 1726,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-05-30T16:04:02Z",
-        "lastFetchAttempt": "2026-12-10T07:15:51.671Z"
+        "lastFetchAttempt": "2026-12-11T08:47:34.293Z"
       }
     },
     {
@@ -574,19 +574,19 @@
         "rag"
       ],
       "meta": {
-        "stars": 79285,
-        "lastUpdated": "2026-12-10T07:15:07Z",
-        "fetchedAt": "2026-12-10T07:15:52.272Z",
-        "forks": 26188,
-        "lastCommit": "2026-12-10T06:49:07Z",
-        "watchers": 2634,
-        "openIssues": 6826,
+        "stars": 79478,
+        "lastUpdated": "2026-12-11T08:38:56Z",
+        "fetchedAt": "2026-12-11T08:47:34.937Z",
+        "forks": 26252,
+        "lastCommit": "2026-12-11T08:40:51Z",
+        "watchers": 2632,
+        "openIssues": 6822,
         "language": "Java",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2010-02-08T13:20:56Z",
-        "lastFetchAttempt": "2026-12-10T07:15:52.024Z"
+        "lastFetchAttempt": "2026-12-11T08:47:34.660Z"
       }
     },
     {
@@ -607,19 +607,19 @@
         "deep-learning"
       ],
       "meta": {
-        "stars": 8910,
-        "lastUpdated": "2026-12-10T01:36:05Z",
-        "fetchedAt": "2026-12-10T07:15:52.585Z",
-        "forks": 1760,
-        "lastCommit": "2026-12-09T16:43:57Z",
+        "stars": 8912,
+        "lastUpdated": "2026-12-11T03:47:28Z",
+        "fetchedAt": "2026-12-11T08:47:35.269Z",
+        "forks": 1763,
+        "lastCommit": "2026-12-10T22:04:18Z",
         "watchers": 103,
-        "openIssues": 559,
+        "openIssues": 562,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "dev",
         "createdAt": "2019-10-11T16:41:38Z",
-        "lastFetchAttempt": "2026-12-10T07:15:52.373Z"
+        "lastFetchAttempt": "2026-12-11T08:47:35.037Z"
       }
     },
     {
@@ -640,11 +640,11 @@
         "perception"
       ],
       "meta": {
-        "stars": 26940,
-        "lastUpdated": "2026-12-10T06:40:02Z",
-        "fetchedAt": "2026-12-10T07:15:52.986Z",
+        "stars": 26946,
+        "lastUpdated": "2026-12-11T07:36:07Z",
+        "fetchedAt": "2026-12-11T08:47:35.597Z",
         "forks": 9959,
-        "lastCommit": "2026-04-16T12:24:54Z",
+        "lastCommit": "2026-12-11T06:33:00Z",
         "watchers": 1090,
         "openIssues": 1054,
         "language": "C++",
@@ -652,7 +652,7 @@
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2017-07-04T19:03:31Z",
-        "lastFetchAttempt": "2026-12-10T07:15:52.685Z"
+        "lastFetchAttempt": "2026-12-11T08:47:35.370Z"
       }
     },
     {
@@ -673,9 +673,9 @@
         "multilingual"
       ],
       "meta": {
-        "stars": 38417,
-        "lastUpdated": "2026-12-10T06:41:20Z",
-        "fetchedAt": "2026-12-10T07:15:53.323Z",
+        "stars": 38424,
+        "lastUpdated": "2026-12-11T08:47:18Z",
+        "fetchedAt": "2026-12-11T08:47:35.923Z",
         "forks": 4309,
         "lastCommit": "2025-04-19T16:00:00Z",
         "watchers": 265,
@@ -685,7 +685,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-11-29T12:17:01Z",
-        "lastFetchAttempt": "2026-12-10T07:15:53.086Z"
+        "lastFetchAttempt": "2026-12-11T08:47:35.698Z"
       }
     },
     {
@@ -704,19 +704,19 @@
         "typo-tolerant"
       ],
       "meta": {
-        "stars": 60179,
-        "forks": 2822,
-        "lastUpdated": "2026-12-10T06:01:07Z",
-        "fetchedAt": "2026-12-10T07:15:53.658Z",
+        "stars": 60190,
+        "forks": 2821,
+        "lastUpdated": "2026-12-11T05:08:28Z",
+        "fetchedAt": "2026-12-11T08:47:36.297Z",
         "watchers": 291,
-        "openIssues": 310,
+        "openIssues": 309,
         "language": "Rust",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2018-04-23T11:45:28Z",
-        "lastCommit": "2026-12-09T17:09:38Z",
-        "lastFetchAttempt": "2026-12-10T07:15:53.424Z"
+        "lastCommit": "2026-12-10T15:57:15Z",
+        "lastFetchAttempt": "2026-12-11T08:47:36.023Z"
       }
     },
     {
@@ -735,19 +735,19 @@
         "cpp"
       ],
       "meta": {
-        "stars": 27215,
-        "forks": 1045,
-        "lastUpdated": "2026-12-10T06:31:44Z",
-        "fetchedAt": "2026-12-10T07:15:54.012Z",
+        "stars": 27216,
+        "forks": 1046,
+        "lastUpdated": "2026-12-11T01:47:57Z",
+        "fetchedAt": "2026-12-11T08:47:36.647Z",
         "watchers": 137,
-        "openIssues": 960,
+        "openIssues": 963,
         "language": "C++",
         "archived": false,
         "disabled": false,
         "defaultBranch": "v31",
         "createdAt": "2017-01-18T08:01:47Z",
         "lastCommit": "2026-11-27T12:06:31Z",
-        "lastFetchAttempt": "2026-12-10T07:15:53.758Z"
+        "lastFetchAttempt": "2026-12-11T08:47:36.397Z"
       }
     },
     {
@@ -766,19 +766,19 @@
         "real-time"
       ],
       "meta": {
-        "stars": 7216,
+        "stars": 7218,
         "forks": 756,
-        "lastUpdated": "2026-12-10T06:29:38Z",
-        "fetchedAt": "2026-12-10T07:15:54.336Z",
+        "lastUpdated": "2026-12-10T16:32:49Z",
+        "fetchedAt": "2026-12-11T08:47:37.021Z",
         "watchers": 162,
-        "openIssues": 287,
+        "openIssues": 286,
         "language": "Java",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2016-06-03T20:54:20Z",
-        "lastCommit": "2026-12-10T07:15:39Z",
-        "lastFetchAttempt": "2026-12-10T07:15:54.112Z"
+        "lastCommit": "2026-12-11T08:01:05Z",
+        "lastFetchAttempt": "2026-12-11T08:47:36.747Z"
       }
     },
     {
@@ -797,19 +797,19 @@
         "materials-science"
       ],
       "meta": {
-        "stars": 7191,
-        "forks": 2449,
-        "lastUpdated": "2026-12-09T21:09:06Z",
-        "fetchedAt": "2026-12-10T07:15:54.649Z",
+        "stars": 7192,
+        "forks": 2452,
+        "lastUpdated": "2026-12-11T08:28:40Z",
+        "fetchedAt": "2026-12-11T08:47:37.369Z",
         "watchers": 142,
-        "openIssues": 1310,
+        "openIssues": 1314,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2015-09-24T23:20:28Z",
         "lastCommit": "2026-08-20T19:01:34Z",
-        "lastFetchAttempt": "2026-12-10T07:15:54.436Z"
+        "lastFetchAttempt": "2026-12-11T08:47:37.122Z"
       }
     },
     {
@@ -831,7 +831,7 @@
         "stars": 4474,
         "forks": 484,
         "lastUpdated": "2026-12-09T12:18:07Z",
-        "fetchedAt": "2026-12-10T07:15:54.985Z",
+        "fetchedAt": "2026-12-11T08:47:37.715Z",
         "watchers": 76,
         "openIssues": 75,
         "language": "Python",
@@ -840,7 +840,7 @@
         "defaultBranch": "main",
         "createdAt": "2022-08-15T05:55:55Z",
         "lastCommit": "2024-07-25T10:33:53Z",
-        "lastFetchAttempt": "2026-12-10T07:15:54.750Z"
+        "lastFetchAttempt": "2026-12-11T08:47:37.469Z"
       }
     },
     {
@@ -859,11 +859,11 @@
         "txt2img"
       ],
       "meta": {
-        "stars": 165428,
-        "forks": 30943,
-        "lastUpdated": "2026-12-10T07:00:48Z",
-        "fetchedAt": "2026-12-10T07:15:55.340Z",
-        "watchers": 1256,
+        "stars": 165426,
+        "forks": 30942,
+        "lastUpdated": "2026-12-11T08:30:03Z",
+        "fetchedAt": "2026-12-11T08:47:38.066Z",
+        "watchers": 1253,
         "openIssues": 2511,
         "language": "Python",
         "archived": false,
@@ -871,7 +871,7 @@
         "defaultBranch": "master",
         "createdAt": "2022-08-22T14:05:26Z",
         "lastCommit": "2026-03-02T07:00:53Z",
-        "lastFetchAttempt": "2026-12-10T07:15:55.086Z"
+        "lastFetchAttempt": "2026-12-11T08:47:37.816Z"
       }
     },
     {
@@ -890,19 +890,19 @@
         "art"
       ],
       "meta": {
-        "stars": 29313,
-        "forks": 3158,
-        "lastUpdated": "2026-12-10T06:55:46Z",
-        "fetchedAt": "2026-12-10T07:15:55.718Z",
+        "stars": 29324,
+        "forks": 3161,
+        "lastUpdated": "2026-12-11T08:13:53Z",
+        "fetchedAt": "2026-12-11T08:47:39.163Z",
         "watchers": 210,
-        "openIssues": 335,
+        "openIssues": 347,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-08-17T01:04:27Z",
-        "lastCommit": "2026-12-10T02:50:24Z",
-        "lastFetchAttempt": "2026-12-10T07:15:55.441Z"
+        "lastCommit": "2026-12-11T00:28:21Z",
+        "lastFetchAttempt": "2026-12-11T08:47:38.166Z"
       }
     },
     {
@@ -922,9 +922,9 @@
       ],
       "meta": {
         "stars": 29984,
-        "forks": 3121,
-        "lastUpdated": "2026-12-10T06:43:27Z",
-        "fetchedAt": "2026-12-10T07:15:56.081Z",
+        "forks": 3120,
+        "lastUpdated": "2026-12-11T07:26:18Z",
+        "fetchedAt": "2026-12-11T08:47:39.527Z",
         "watchers": 242,
         "openIssues": 16,
         "language": "Python",
@@ -933,7 +933,7 @@
         "defaultBranch": "main",
         "createdAt": "2024-02-20T03:01:34Z",
         "lastCommit": "2026-04-09T01:52:40Z",
-        "lastFetchAttempt": "2026-12-10T07:15:55.819Z"
+        "lastFetchAttempt": "2026-12-11T08:47:39.263Z"
       }
     },
     {
@@ -952,19 +952,19 @@
         "llm"
       ],
       "meta": {
-        "stars": 123158,
-        "forks": 13800,
-        "lastUpdated": "2026-12-10T07:07:17Z",
-        "fetchedAt": "2026-12-10T07:15:56.407Z",
-        "watchers": 474,
-        "openIssues": 571,
+        "stars": 123227,
+        "forks": 13803,
+        "lastUpdated": "2026-12-11T08:42:22Z",
+        "fetchedAt": "2026-12-11T08:47:39.929Z",
+        "watchers": 475,
+        "openIssues": 568,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-10-31T16:00:56Z",
         "lastCommit": "2026-12-09T15:50:25Z",
-        "lastFetchAttempt": "2026-12-10T07:15:56.181Z"
+        "lastFetchAttempt": "2026-12-11T08:47:39.628Z"
       }
     },
     {
@@ -985,19 +985,19 @@
         "cross-platform"
       ],
       "meta": {
-        "stars": 395947,
-        "lastUpdated": "2026-12-10T07:09:56Z",
-        "fetchedAt": "2026-12-10T07:15:56.780Z",
-        "forks": 83134,
-        "lastCommit": "2026-12-10T07:11:14Z",
-        "watchers": 1691,
-        "openIssues": 10287,
+        "stars": 396001,
+        "lastUpdated": "2026-12-11T08:28:13Z",
+        "fetchedAt": "2026-12-11T08:47:40.246Z",
+        "forks": 83148,
+        "lastCommit": "2026-12-11T08:47:07Z",
+        "watchers": 1690,
+        "openIssues": 10379,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-11-24T10:16:47Z",
-        "lastFetchAttempt": "2026-12-10T07:15:56.507Z"
+        "lastFetchAttempt": "2026-12-11T08:47:40.029Z"
       }
     },
     {
@@ -1019,19 +1019,19 @@
         "local"
       ],
       "meta": {
-        "stars": 34762,
-        "lastUpdated": "2026-12-10T06:49:31Z",
-        "fetchedAt": "2026-12-10T07:15:57.127Z",
-        "forks": 3654,
+        "stars": 34799,
+        "lastUpdated": "2026-12-11T08:09:20Z",
+        "fetchedAt": "2026-12-11T08:47:40.599Z",
+        "forks": 3653,
         "lastCommit": "2026-11-05T05:31:20Z",
         "watchers": 145,
-        "openIssues": 918,
+        "openIssues": 915,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-08-07T10:29:51Z",
-        "lastFetchAttempt": "2026-12-10T07:15:56.880Z"
+        "lastFetchAttempt": "2026-12-11T08:47:40.347Z"
       }
     },
     {
@@ -1059,9 +1059,9 @@
       "meta": {
         "stars": 11232,
         "forks": 578,
-        "lastUpdated": "2026-12-10T00:31:17Z",
-        "lastCommit": "2026-12-09T17:43:20Z",
-        "fetchedAt": "2026-12-10T07:15:57.479Z",
+        "lastUpdated": "2026-12-10T13:52:57Z",
+        "lastCommit": "2026-12-11T02:58:39Z",
+        "fetchedAt": "2026-12-11T08:47:40.976Z",
         "watchers": 30,
         "openIssues": 58,
         "language": "TypeScript",
@@ -1069,7 +1069,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-06-15T17:11:37Z",
-        "lastFetchAttempt": "2026-12-10T07:15:57.227Z"
+        "lastFetchAttempt": "2026-12-11T08:47:40.699Z"
       }
     },
     {
@@ -1094,16 +1094,16 @@
         "stars": 2634,
         "forks": 764,
         "lastUpdated": "2026-12-07T02:07:27Z",
-        "lastCommit": "2026-12-10T05:44:16Z",
-        "fetchedAt": "2026-12-10T07:15:57.820Z",
+        "lastCommit": "2026-12-11T04:54:53Z",
+        "fetchedAt": "2026-12-11T08:47:41.329Z",
         "watchers": 32,
-        "openIssues": 341,
+        "openIssues": 339,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2021-07-12T23:15:48Z",
-        "lastFetchAttempt": "2026-12-10T07:15:57.579Z"
+        "lastFetchAttempt": "2026-12-11T08:47:41.076Z"
       }
     },
     {
@@ -1129,19 +1129,19 @@
         "webscraping"
       ],
       "meta": {
-        "stars": 31126,
-        "forks": 4311,
-        "lastUpdated": "2026-12-10T05:31:21Z",
+        "stars": 31142,
+        "forks": 4316,
+        "lastUpdated": "2026-12-11T08:32:31Z",
         "lastCommit": "2026-11-28T18:34:39Z",
-        "fetchedAt": "2026-12-10T07:15:58.200Z",
+        "fetchedAt": "2026-12-11T08:47:41.649Z",
         "watchers": 170,
-        "openIssues": 64,
+        "openIssues": 65,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-05-12T10:33:54Z",
-        "lastFetchAttempt": "2026-12-10T07:15:57.921Z"
+        "lastFetchAttempt": "2026-12-11T08:47:41.429Z"
       }
     },
     {
@@ -1161,19 +1161,19 @@
         "trading"
       ],
       "meta": {
-        "stars": 125953,
-        "forks": 24078,
-        "lastUpdated": "2026-12-10T06:50:31Z",
+        "stars": 126059,
+        "forks": 24092,
+        "lastUpdated": "2026-12-11T08:28:07Z",
         "lastCommit": "2026-12-08T21:46:59Z",
-        "fetchedAt": "2026-12-10T07:15:58.527Z",
-        "watchers": 932,
-        "openIssues": 163,
+        "fetchedAt": "2026-12-11T08:47:41.964Z",
+        "watchers": 934,
+        "openIssues": 166,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-12-28T03:31:08Z",
-        "lastFetchAttempt": "2026-12-10T07:15:58.301Z"
+        "lastFetchAttempt": "2026-12-11T08:47:41.749Z"
       }
     },
     {
@@ -1199,7 +1199,7 @@
         "forks": 525,
         "lastUpdated": "2026-12-10T05:33:26Z",
         "lastCommit": "2026-08-16T15:45:25Z",
-        "fetchedAt": "2026-12-10T07:15:58.899Z",
+        "fetchedAt": "2026-12-11T08:47:42.364Z",
         "watchers": 46,
         "openIssues": 31,
         "language": "Python",
@@ -1207,7 +1207,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-04-07T17:45:48Z",
-        "lastFetchAttempt": "2026-12-10T07:15:58.627Z"
+        "lastFetchAttempt": "2026-12-11T08:47:42.065Z"
       }
     },
     {
@@ -1236,19 +1236,19 @@
         "trading-tasks"
       ],
       "meta": {
-        "stars": 17285,
-        "forks": 3682,
-        "lastUpdated": "2026-12-10T06:49:51Z",
+        "stars": 17291,
+        "forks": 3681,
+        "lastUpdated": "2026-12-11T08:11:39Z",
         "lastCommit": "2026-12-08T00:33:51Z",
-        "fetchedAt": "2026-12-10T07:15:59.253Z",
+        "fetchedAt": "2026-12-11T08:47:42.720Z",
         "watchers": 233,
-        "openIssues": 326,
+        "openIssues": 329,
         "language": "Jupyter Notebook",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2020-07-26T13:18:16Z",
-        "lastFetchAttempt": "2026-12-10T07:15:58.999Z"
+        "lastFetchAttempt": "2026-12-11T08:47:42.464Z"
       }
     },
     {
@@ -1266,19 +1266,19 @@
         "robotics"
       ],
       "meta": {
-        "stars": 64367,
-        "forks": 11469,
-        "lastUpdated": "2026-12-10T06:29:08Z",
-        "lastCommit": "2026-12-10T05:58:32Z",
-        "fetchedAt": "2026-12-10T07:15:59.576Z",
+        "stars": 64375,
+        "forks": 11473,
+        "lastUpdated": "2026-12-11T08:35:14Z",
+        "lastCommit": "2026-12-11T02:52:21Z",
+        "fetchedAt": "2026-12-11T08:47:43.064Z",
         "watchers": 1316,
-        "openIssues": 174,
+        "openIssues": 173,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2016-11-24T01:33:30Z",
-        "lastFetchAttempt": "2026-12-10T07:15:59.354Z"
+        "lastFetchAttempt": "2026-12-11T08:47:42.820Z"
       }
     },
     {
@@ -1313,18 +1313,18 @@
       ],
       "meta": {
         "stars": 88981,
-        "forks": 58281,
-        "lastUpdated": "2026-12-10T06:25:31Z",
+        "forks": 58272,
+        "lastUpdated": "2026-12-11T08:39:41Z",
         "lastCommit": "2026-10-20T10:19:31Z",
-        "fetchedAt": "2026-12-10T07:15:59.898Z",
+        "fetchedAt": "2026-12-11T08:47:43.398Z",
         "watchers": 489,
-        "openIssues": 886,
+        "openIssues": 887,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-03-10T18:27:54Z",
-        "lastFetchAttempt": "2026-12-10T07:15:59.677Z"
+        "lastFetchAttempt": "2026-12-11T08:47:43.165Z"
       }
     },
     {
@@ -1351,19 +1351,19 @@
         "vercel-ai-sdk"
       ],
       "meta": {
-        "stars": 9406,
+        "stars": 9411,
         "forks": 2383,
-        "lastUpdated": "2026-12-10T05:34:40Z",
-        "lastCommit": "2026-12-05T02:57:28Z",
-        "fetchedAt": "2026-12-10T07:16:00.194Z",
+        "lastUpdated": "2026-12-11T08:40:43Z",
+        "lastCommit": "2026-12-11T02:50:20Z",
+        "fetchedAt": "2026-12-11T08:47:43.754Z",
         "watchers": 64,
-        "openIssues": 52,
+        "openIssues": 53,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-04-05T13:55:29Z",
-        "lastFetchAttempt": "2026-12-10T07:15:59.998Z"
+        "lastFetchAttempt": "2026-12-11T08:47:43.498Z"
       }
     },
     {
@@ -1394,19 +1394,19 @@
         "webui"
       ],
       "meta": {
-        "stars": 38658,
-        "forks": 3357,
-        "lastUpdated": "2026-12-10T07:14:35Z",
-        "lastCommit": "2026-12-10T03:47:28Z",
-        "fetchedAt": "2026-12-10T07:16:00.543Z",
-        "watchers": 114,
-        "openIssues": 1260,
+        "stars": 38699,
+        "forks": 3358,
+        "lastUpdated": "2026-12-11T08:46:21Z",
+        "lastCommit": "2026-12-11T08:30:15Z",
+        "fetchedAt": "2026-12-11T08:47:44.135Z",
+        "watchers": 113,
+        "openIssues": 1263,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2026-02-24T03:42:56Z",
-        "lastFetchAttempt": "2026-12-10T07:16:00.294Z"
+        "lastFetchAttempt": "2026-12-11T08:47:43.855Z"
       }
     },
     {
@@ -1435,19 +1435,19 @@
         "vector-search"
       ],
       "meta": {
-        "stars": 33741,
-        "forks": 4811,
-        "lastUpdated": "2026-12-10T06:35:31Z",
-        "lastCommit": "2026-12-10T07:11:51Z",
-        "fetchedAt": "2026-12-10T07:16:00.871Z",
-        "watchers": 153,
-        "openIssues": 674,
+        "stars": 33755,
+        "forks": 4817,
+        "lastUpdated": "2026-12-11T08:45:05Z",
+        "lastCommit": "2026-12-11T08:31:09Z",
+        "fetchedAt": "2026-12-11T08:47:44.488Z",
+        "watchers": 154,
+        "openIssues": 676,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-04-27T06:04:01Z",
-        "lastFetchAttempt": "2026-12-10T07:16:00.643Z"
+        "lastFetchAttempt": "2026-12-11T08:47:44.235Z"
       }
     },
     {
@@ -1474,19 +1474,19 @@
         "openai"
       ],
       "meta": {
-        "stars": 42708,
-        "forks": 4410,
-        "lastUpdated": "2026-12-10T06:06:21Z",
+        "stars": 42712,
+        "forks": 4411,
+        "lastUpdated": "2026-12-11T08:30:27Z",
         "lastCommit": "2026-12-06T05:45:33Z",
-        "fetchedAt": "2026-12-10T07:16:01.240Z",
-        "watchers": 218,
-        "openIssues": 1402,
+        "fetchedAt": "2026-12-11T08:47:44.849Z",
+        "watchers": 219,
+        "openIssues": 1404,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-03-06T12:22:15Z",
-        "lastFetchAttempt": "2026-12-10T07:16:00.971Z"
+        "lastFetchAttempt": "2026-12-11T08:47:44.589Z"
       }
     },
     {
@@ -1503,19 +1503,19 @@
         "search-engine"
       ],
       "meta": {
-        "stars": 16567,
-        "forks": 1079,
-        "lastUpdated": "2026-12-10T05:36:03Z",
-        "lastCommit": "2026-12-09T15:55:10Z",
-        "fetchedAt": "2026-12-10T07:16:01.614Z",
+        "stars": 16575,
+        "forks": 1081,
+        "lastUpdated": "2026-12-11T02:31:51Z",
+        "lastCommit": "2026-12-10T12:11:27Z",
+        "fetchedAt": "2026-12-11T08:47:45.313Z",
         "watchers": 138,
-        "openIssues": 568,
+        "openIssues": 571,
         "language": "Rust",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2016-01-11T08:32:16Z",
-        "lastFetchAttempt": "2026-12-10T07:16:01.341Z"
+        "lastFetchAttempt": "2026-12-11T08:47:44.949Z"
       }
     },
     {
@@ -1536,19 +1536,19 @@
         "search-engine"
       ],
       "meta": {
-        "stars": 14133,
+        "stars": 14141,
         "forks": 3046,
-        "lastUpdated": "2026-12-10T04:37:46Z",
-        "lastCommit": "2026-12-10T04:47:17Z",
-        "fetchedAt": "2026-12-10T07:16:01.994Z",
+        "lastUpdated": "2026-12-11T05:17:52Z",
+        "lastCommit": "2026-12-11T02:55:55Z",
+        "fetchedAt": "2026-12-11T08:47:45.697Z",
         "watchers": 175,
-        "openIssues": 3459,
+        "openIssues": 3474,
         "language": "Java",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2021-01-29T22:10:00Z",
-        "lastFetchAttempt": "2026-12-10T07:16:01.714Z"
+        "lastFetchAttempt": "2026-12-11T08:47:45.414Z"
       }
     },
     {
@@ -1574,19 +1574,19 @@
         "python"
       ],
       "meta": {
-        "stars": 188403,
-        "forks": 45806,
-        "lastUpdated": "2026-12-10T07:10:05Z",
-        "lastCommit": "2026-12-10T05:52:17Z",
-        "fetchedAt": "2026-12-10T07:16:02.327Z",
-        "watchers": 1521,
-        "openIssues": 871,
+        "stars": 188440,
+        "forks": 45803,
+        "lastUpdated": "2026-12-11T08:31:02Z",
+        "lastCommit": "2026-12-11T08:46:57Z",
+        "fetchedAt": "2026-12-11T08:47:46.055Z",
+        "watchers": 1522,
+        "openIssues": 889,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2023-03-16T09:21:07Z",
-        "lastFetchAttempt": "2026-12-10T07:16:02.095Z"
+        "lastFetchAttempt": "2026-12-11T08:47:45.798Z"
       }
     },
     {
@@ -1621,19 +1621,19 @@
         "terminal"
       ],
       "meta": {
-        "stars": 4508,
-        "forks": 499,
-        "lastUpdated": "2026-12-09T12:18:12Z",
-        "lastCommit": "2026-12-10T06:10:57Z",
-        "fetchedAt": "2026-12-10T07:16:02.734Z",
+        "stars": 4509,
+        "forks": 500,
+        "lastUpdated": "2026-12-10T20:29:05Z",
+        "lastCommit": "2026-12-11T08:35:03Z",
+        "fetchedAt": "2026-12-11T08:47:46.392Z",
         "watchers": 39,
-        "openIssues": 84,
+        "openIssues": 111,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2023-03-24T16:25:01Z",
-        "lastFetchAttempt": "2026-12-10T07:16:02.428Z"
+        "lastFetchAttempt": "2026-12-11T08:47:46.155Z"
       }
     },
     {
@@ -1666,19 +1666,19 @@
         "xai-api"
       ],
       "meta": {
-        "stars": 7179,
-        "forks": 1606,
-        "lastUpdated": "2026-12-09T12:18:12Z",
-        "lastCommit": "2026-12-09T09:59:19Z",
-        "fetchedAt": "2026-12-10T07:16:03.035Z",
+        "stars": 7180,
+        "forks": 1608,
+        "lastUpdated": "2026-12-11T08:15:39Z",
+        "lastCommit": "2026-12-10T22:18:32Z",
+        "fetchedAt": "2026-12-11T08:47:46.709Z",
         "watchers": 70,
-        "openIssues": 185,
+        "openIssues": 186,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-03-19T04:50:47Z",
-        "lastFetchAttempt": "2026-12-10T07:16:02.835Z"
+        "lastFetchAttempt": "2026-12-11T08:47:46.493Z"
       }
     },
     {
@@ -1703,19 +1703,19 @@
         "vercel-ai-sdk"
       ],
       "meta": {
-        "stars": 13605,
+        "stars": 13621,
         "forks": 1397,
-        "lastUpdated": "2026-12-10T06:24:35Z",
-        "lastCommit": "2026-12-10T07:06:26Z",
-        "fetchedAt": "2026-12-10T07:16:03.431Z",
-        "watchers": 84,
-        "openIssues": 19,
+        "lastUpdated": "2026-12-11T07:59:44Z",
+        "lastCommit": "2026-12-11T07:04:53Z",
+        "fetchedAt": "2026-12-11T08:47:47.022Z",
+        "watchers": 83,
+        "openIssues": 34,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-11-22T16:01:17Z",
-        "lastFetchAttempt": "2026-12-10T07:16:03.135Z"
+        "lastFetchAttempt": "2026-12-11T08:47:46.809Z"
       }
     },
     {
@@ -1750,19 +1750,19 @@
         "transformers"
       ],
       "meta": {
-        "stars": 18411,
-        "forks": 2288,
-        "lastUpdated": "2026-12-10T07:07:57Z",
-        "lastCommit": "2026-12-09T19:43:33Z",
-        "fetchedAt": "2026-12-10T07:16:03.811Z",
+        "stars": 18413,
+        "forks": 2287,
+        "lastUpdated": "2026-12-11T08:16:32Z",
+        "lastCommit": "2026-12-11T08:07:27Z",
+        "fetchedAt": "2026-12-11T08:47:47.372Z",
         "watchers": 97,
-        "openIssues": 91,
+        "openIssues": 85,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-02-02T11:03:23Z",
-        "lastFetchAttempt": "2026-12-10T07:16:03.531Z"
+        "lastFetchAttempt": "2026-12-11T08:47:47.122Z"
       }
     },
     {
@@ -1786,19 +1786,19 @@
         "pull-requests"
       ],
       "meta": {
-        "stars": 16986,
-        "forks": 2292,
-        "lastUpdated": "2026-12-10T07:03:03Z",
+        "stars": 17007,
+        "forks": 2296,
+        "lastUpdated": "2026-12-11T08:35:41Z",
         "lastCommit": "2026-12-07T23:16:01Z",
-        "fetchedAt": "2026-12-10T07:16:04.130Z",
+        "fetchedAt": "2026-12-11T08:47:47.706Z",
         "watchers": 62,
-        "openIssues": 122,
+        "openIssues": 125,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-07-05T21:02:15Z",
-        "lastFetchAttempt": "2026-12-10T07:16:03.911Z"
+        "lastFetchAttempt": "2026-12-11T08:47:47.472Z"
       }
     },
     {
@@ -1812,11 +1812,11 @@
       "koreanSupport": false,
       "tags": [],
       "meta": {
-        "stars": 4350,
+        "stars": 4353,
         "forks": 576,
-        "lastUpdated": "2026-12-09T12:18:37Z",
+        "lastUpdated": "2026-12-11T08:29:15Z",
         "lastCommit": "2026-06-19T01:27:27Z",
-        "fetchedAt": "2026-12-10T07:16:04.438Z",
+        "fetchedAt": "2026-12-11T08:47:48.046Z",
         "watchers": 51,
         "openIssues": 59,
         "language": "Jupyter Notebook",
@@ -1824,7 +1824,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-02-13T23:19:47Z",
-        "lastFetchAttempt": "2026-12-10T07:16:04.230Z"
+        "lastFetchAttempt": "2026-12-11T08:47:47.806Z"
       }
     },
     {
@@ -1847,11 +1847,11 @@
         "openai"
       ],
       "meta": {
-        "stars": 11299,
-        "forks": 1330,
-        "lastUpdated": "2026-12-10T00:59:42Z",
-        "lastCommit": "2026-12-10T06:47:38Z",
-        "fetchedAt": "2026-12-10T07:16:04.819Z",
+        "stars": 11306,
+        "forks": 1329,
+        "lastUpdated": "2026-12-11T06:34:27Z",
+        "lastCommit": "2026-12-11T08:22:48Z",
+        "fetchedAt": "2026-12-11T08:47:48.393Z",
         "watchers": 45,
         "openIssues": 2,
         "language": "Python",
@@ -1859,7 +1859,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-05-21T21:44:24Z",
-        "lastFetchAttempt": "2026-12-10T07:16:04.539Z"
+        "lastFetchAttempt": "2026-12-11T08:47:48.146Z"
       }
     },
     {
@@ -1881,19 +1881,19 @@
         "mcp"
       ],
       "meta": {
-        "stars": 15007,
-        "forks": 1909,
-        "lastUpdated": "2026-12-10T07:02:10Z",
-        "lastCommit": "2026-12-10T07:15:43Z",
-        "fetchedAt": "2026-12-10T07:16:05.146Z",
+        "stars": 15087,
+        "forks": 1918,
+        "lastUpdated": "2026-12-11T08:36:52Z",
+        "lastCommit": "2026-12-11T08:33:25Z",
+        "fetchedAt": "2026-12-11T08:47:48.740Z",
         "watchers": 54,
-        "openIssues": 299,
+        "openIssues": 335,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2026-08-17T00:44:59Z",
-        "lastFetchAttempt": "2026-12-10T07:16:04.918Z"
+        "lastFetchAttempt": "2026-12-11T08:47:48.494Z"
       }
     },
     {
@@ -1913,19 +1913,19 @@
         "optimization"
       ],
       "meta": {
-        "stars": 4114,
-        "forks": 544,
-        "lastUpdated": "2026-12-10T01:29:20Z",
-        "lastCommit": "2026-12-10T01:53:27Z",
-        "fetchedAt": "2026-12-10T07:16:05.490Z",
+        "stars": 4117,
+        "forks": 545,
+        "lastUpdated": "2026-12-11T01:36:33Z",
+        "lastCommit": "2026-12-11T07:40:44Z",
+        "fetchedAt": "2026-12-11T08:47:49.070Z",
         "watchers": 38,
-        "openIssues": 282,
+        "openIssues": 270,
         "language": "C++",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2023-07-30T19:55:48Z",
-        "lastFetchAttempt": "2026-12-10T07:16:05.246Z"
+        "lastFetchAttempt": "2026-12-11T08:47:48.840Z"
       }
     },
     {
@@ -1948,19 +1948,19 @@
         "stateful-agents"
       ],
       "meta": {
-        "stars": 3991,
-        "forks": 492,
-        "lastUpdated": "2026-12-09T22:54:00Z",
-        "lastCommit": "2026-12-10T03:51:05Z",
-        "fetchedAt": "2026-12-10T07:16:05.807Z",
-        "watchers": 16,
-        "openIssues": 52,
+        "stars": 4001,
+        "forks": 494,
+        "lastUpdated": "2026-12-11T08:37:50Z",
+        "lastCommit": "2026-12-11T00:35:54Z",
+        "fetchedAt": "2026-12-11T08:47:49.644Z",
+        "watchers": 17,
+        "openIssues": 53,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-10-25T04:17:51Z",
-        "lastFetchAttempt": "2026-12-10T07:16:05.590Z"
+        "lastFetchAttempt": "2026-12-11T08:47:49.170Z"
       }
     },
     {
@@ -1998,16 +1998,16 @@
         "stars": 3761,
         "forks": 465,
         "lastUpdated": "2026-12-10T05:35:25Z",
-        "lastCommit": "2026-12-07T14:31:05Z",
-        "fetchedAt": "2026-12-10T07:16:06.163Z",
+        "lastCommit": "2026-12-10T13:31:49Z",
+        "fetchedAt": "2026-12-11T08:47:49.950Z",
         "watchers": 40,
-        "openIssues": 47,
+        "openIssues": 48,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-02-19T19:44:18Z",
-        "lastFetchAttempt": "2026-12-10T07:16:05.906Z"
+        "lastFetchAttempt": "2026-12-11T08:47:49.745Z"
       }
     },
     {
@@ -2034,19 +2034,19 @@
         "vscode-extension"
       ],
       "meta": {
-        "stars": 28262,
-        "forks": 3446,
-        "lastUpdated": "2026-12-10T05:52:25Z",
-        "lastCommit": "2026-12-10T05:32:34Z",
-        "fetchedAt": "2026-12-10T07:16:06.523Z",
+        "stars": 28277,
+        "forks": 3450,
+        "lastUpdated": "2026-12-11T08:41:20Z",
+        "lastCommit": "2026-12-11T07:18:00Z",
+        "fetchedAt": "2026-12-11T08:47:50.326Z",
         "watchers": 116,
-        "openIssues": 1098,
+        "openIssues": 1091,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-03-10T15:34:26Z",
-        "lastFetchAttempt": "2026-12-10T07:16:06.263Z"
+        "lastFetchAttempt": "2026-12-11T08:47:50.050Z"
       }
     },
     {
@@ -2073,18 +2073,18 @@
       ],
       "meta": {
         "stars": 7009,
-        "forks": 597,
-        "lastUpdated": "2026-12-10T06:48:45Z",
-        "lastCommit": "2026-12-10T06:17:09Z",
-        "fetchedAt": "2026-12-10T07:16:06.882Z",
-        "watchers": 52,
-        "openIssues": 130,
+        "forks": 604,
+        "lastUpdated": "2026-12-11T08:18:09Z",
+        "lastCommit": "2026-12-11T08:45:51Z",
+        "fetchedAt": "2026-12-11T08:47:50.659Z",
+        "watchers": 51,
+        "openIssues": 162,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-01-10T12:25:00Z",
-        "lastFetchAttempt": "2026-12-10T07:16:06.623Z"
+        "lastFetchAttempt": "2026-12-11T08:47:50.426Z"
       }
     },
     {
@@ -2111,11 +2111,11 @@
         "vicuna"
       ],
       "meta": {
-        "stars": 20399,
-        "forks": 3048,
-        "lastUpdated": "2026-12-10T03:40:40Z",
-        "lastCommit": "2026-12-07T12:16:28Z",
-        "fetchedAt": "2026-12-10T07:16:07.240Z",
+        "stars": 20405,
+        "forks": 3049,
+        "lastUpdated": "2026-12-11T08:23:08Z",
+        "lastCommit": "2026-12-11T03:04:31Z",
+        "fetchedAt": "2026-12-11T08:47:50.996Z",
         "watchers": 142,
         "openIssues": 574,
         "language": "Python",
@@ -2123,7 +2123,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-04-13T14:52:43Z",
-        "lastFetchAttempt": "2026-12-10T07:16:06.982Z"
+        "lastFetchAttempt": "2026-12-11T08:47:50.759Z"
       }
     },
     {
@@ -2155,19 +2155,19 @@
         "plugin"
       ],
       "meta": {
-        "stars": 6972,
+        "stars": 6975,
         "forks": 480,
-        "lastUpdated": "2026-12-10T04:40:50Z",
+        "lastUpdated": "2026-12-11T02:06:01Z",
         "lastCommit": "2026-12-07T20:31:21Z",
-        "fetchedAt": "2026-12-10T07:16:07.568Z",
-        "watchers": 26,
+        "fetchedAt": "2026-12-11T08:47:51.322Z",
+        "watchers": 25,
         "openIssues": 15,
         "language": "Lua",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-12-27T17:32:51Z",
-        "lastFetchAttempt": "2026-12-10T07:16:07.340Z"
+        "lastFetchAttempt": "2026-12-11T08:47:51.097Z"
       }
     },
     {
@@ -2189,11 +2189,11 @@
         "rust"
       ],
       "meta": {
-        "stars": 69049,
+        "stars": 69059,
         "forks": 5950,
-        "lastUpdated": "2026-12-10T05:46:00Z",
+        "lastUpdated": "2026-12-11T08:16:44Z",
         "lastCommit": "2026-12-09T23:41:03Z",
-        "fetchedAt": "2026-12-10T07:16:07.893Z",
+        "fetchedAt": "2026-12-11T08:47:51.702Z",
         "watchers": 447,
         "openIssues": 40,
         "language": "Rust",
@@ -2201,7 +2201,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-07-14T07:10:44Z",
-        "lastFetchAttempt": "2026-12-10T07:16:07.668Z"
+        "lastFetchAttempt": "2026-12-11T08:47:51.422Z"
       }
     },
     {
@@ -2229,19 +2229,19 @@
         "sonnet"
       ],
       "meta": {
-        "stars": 50411,
-        "forks": 5172,
-        "lastUpdated": "2026-12-10T06:02:31Z",
+        "stars": 50431,
+        "forks": 5176,
+        "lastUpdated": "2026-12-11T07:56:32Z",
         "lastCommit": "2026-05-22T14:02:20Z",
-        "fetchedAt": "2026-12-10T07:16:08.303Z",
-        "watchers": 271,
-        "openIssues": 2033,
+        "fetchedAt": "2026-12-11T08:47:52.081Z",
+        "watchers": 272,
+        "openIssues": 2038,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-05-09T18:57:49Z",
-        "lastFetchAttempt": "2026-12-10T07:16:07.993Z"
+        "lastFetchAttempt": "2026-12-11T08:47:51.802Z"
       }
     },
     {
@@ -2271,18 +2271,18 @@
       ],
       "meta": {
         "stars": 2798,
-        "forks": 307,
+        "forks": 308,
         "lastUpdated": "2026-12-09T08:42:09Z",
         "lastCommit": "2026-10-29T06:11:17Z",
-        "fetchedAt": "2026-12-10T07:16:08.672Z",
+        "fetchedAt": "2026-12-11T08:47:52.447Z",
         "watchers": 37,
-        "openIssues": 13,
+        "openIssues": 14,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-10-17T02:43:31Z",
-        "lastFetchAttempt": "2026-12-10T07:16:08.404Z"
+        "lastFetchAttempt": "2026-12-11T08:47:52.181Z"
       }
     },
     {
@@ -2315,19 +2315,19 @@
         "stock-data"
       ],
       "meta": {
-        "stars": 50961,
-        "forks": 8046,
-        "lastUpdated": "2026-12-10T06:35:57Z",
+        "stars": 50987,
+        "forks": 8050,
+        "lastUpdated": "2026-12-11T08:38:10Z",
         "lastCommit": "2026-12-09T12:44:03Z",
-        "fetchedAt": "2026-12-10T07:16:09.069Z",
+        "fetchedAt": "2026-12-11T08:47:52.769Z",
         "watchers": 501,
-        "openIssues": 531,
+        "openIssues": 536,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2020-08-14T06:46:00Z",
-        "lastFetchAttempt": "2026-12-10T07:16:08.773Z"
+        "lastFetchAttempt": "2026-12-11T08:47:52.547Z"
       }
     },
     {
@@ -2352,19 +2352,19 @@
         "temporalio"
       ],
       "meta": {
-        "stars": 3940,
+        "stars": 3943,
         "forks": 456,
-        "lastUpdated": "2026-12-10T04:56:19Z",
-        "lastCommit": "2026-12-10T07:13:49Z",
-        "fetchedAt": "2026-12-10T07:16:09.491Z",
+        "lastUpdated": "2026-12-11T08:45:10Z",
+        "lastCommit": "2026-12-11T04:21:09Z",
+        "fetchedAt": "2026-12-11T08:47:53.108Z",
         "watchers": 20,
-        "openIssues": 165,
+        "openIssues": 166,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-02-27T06:48:32Z",
-        "lastFetchAttempt": "2026-12-10T07:16:09.169Z"
+        "lastFetchAttempt": "2026-12-11T08:47:52.869Z"
       }
     },
     {
@@ -2394,19 +2394,19 @@
         "stream-filtering"
       ],
       "meta": {
-        "stars": 12120,
-        "forks": 658,
-        "lastUpdated": "2026-12-10T00:19:00Z",
-        "lastCommit": "2026-12-10T06:36:00Z",
-        "fetchedAt": "2026-12-10T07:16:09.819Z",
+        "stars": 12122,
+        "forks": 657,
+        "lastUpdated": "2026-12-11T00:48:33Z",
+        "lastCommit": "2026-12-10T16:14:11Z",
+        "fetchedAt": "2026-12-11T08:47:53.448Z",
         "watchers": 114,
-        "openIssues": 668,
+        "openIssues": 670,
         "language": "C++",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2017-06-28T01:15:30Z",
-        "lastFetchAttempt": "2026-12-10T07:16:09.591Z"
+        "lastFetchAttempt": "2026-12-11T08:47:53.208Z"
       }
     },
     {
@@ -2440,7 +2440,7 @@
         "forks": 409,
         "lastUpdated": "2026-12-07T12:07:09Z",
         "lastCommit": "2026-10-18T16:53:33Z",
-        "fetchedAt": "2026-12-10T07:16:10.143Z",
+        "fetchedAt": "2026-12-11T08:47:53.766Z",
         "watchers": 45,
         "openIssues": 40,
         "language": "TypeScript",
@@ -2448,7 +2448,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-05-10T12:01:50Z",
-        "lastFetchAttempt": "2026-12-10T07:16:09.920Z"
+        "lastFetchAttempt": "2026-12-11T08:47:53.548Z"
       }
     },
     {
@@ -2462,19 +2462,19 @@
       "koreanSupport": false,
       "tags": [],
       "meta": {
-        "stars": 23074,
+        "stars": 23084,
         "forks": 2545,
-        "lastUpdated": "2026-12-10T06:43:48Z",
-        "lastCommit": "2026-12-10T06:03:57Z",
-        "fetchedAt": "2026-12-10T07:16:10.484Z",
+        "lastUpdated": "2026-12-11T08:15:58Z",
+        "lastCommit": "2026-12-11T06:12:16Z",
+        "fetchedAt": "2026-12-11T08:47:54.056Z",
         "watchers": 87,
-        "openIssues": 134,
+        "openIssues": 129,
         "language": "Rust",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2026-05-08T01:42:41Z",
-        "lastFetchAttempt": "2026-12-10T07:16:10.244Z"
+        "lastFetchAttempt": "2026-12-11T08:47:53.867Z"
       }
     },
     {
@@ -2502,16 +2502,16 @@
         "stars": 7396,
         "forks": 585,
         "lastUpdated": "2026-12-09T17:41:34Z",
-        "lastCommit": "2026-12-09T07:11:55Z",
-        "fetchedAt": "2026-12-10T07:16:10.848Z",
+        "lastCommit": "2026-12-11T08:41:00Z",
+        "fetchedAt": "2026-12-11T08:47:54.393Z",
         "watchers": 61,
-        "openIssues": 60,
+        "openIssues": 55,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2022-12-24T20:59:11Z",
-        "lastFetchAttempt": "2026-12-10T07:16:10.584Z"
+        "lastFetchAttempt": "2026-12-11T08:47:54.156Z"
       }
     },
     {
@@ -2525,11 +2525,11 @@
       "koreanSupport": false,
       "tags": [],
       "meta": {
-        "stars": 10913,
-        "forks": 1274,
-        "lastUpdated": "2026-12-10T07:13:45Z",
+        "stars": 10916,
+        "forks": 1275,
+        "lastUpdated": "2026-12-11T05:51:16Z",
         "lastCommit": "2026-12-08T23:04:57Z",
-        "fetchedAt": "2026-12-10T07:16:11.233Z",
+        "fetchedAt": "2026-12-11T08:47:54.771Z",
         "watchers": 81,
         "openIssues": 79,
         "language": "TypeScript",
@@ -2537,7 +2537,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-07-16T04:27:43Z",
-        "lastFetchAttempt": "2026-12-10T07:16:10.948Z"
+        "lastFetchAttempt": "2026-12-11T08:47:54.493Z"
       }
     },
     {
@@ -2556,11 +2556,11 @@
         "rag"
       ],
       "meta": {
-        "stars": 25953,
-        "forks": 2177,
-        "lastUpdated": "2026-12-10T05:31:45Z",
+        "stars": 25957,
+        "forks": 2176,
+        "lastUpdated": "2026-12-11T08:32:05Z",
         "lastCommit": "2026-07-14T16:53:59Z",
-        "fetchedAt": "2026-12-10T07:16:11.559Z",
+        "fetchedAt": "2026-12-11T08:47:55.084Z",
         "watchers": 127,
         "openIssues": 278,
         "language": "Python",
@@ -2568,7 +2568,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2024-03-25T08:16:42Z",
-        "lastFetchAttempt": "2026-12-10T07:16:11.333Z"
+        "lastFetchAttempt": "2026-12-11T08:47:54.871Z"
       }
     },
     {
@@ -2589,19 +2589,19 @@
         "jupyterlab-extension"
       ],
       "meta": {
-        "stars": 4463,
+        "stars": 4464,
         "forks": 544,
-        "lastUpdated": "2026-12-10T01:50:44Z",
-        "lastCommit": "2026-12-10T06:03:46Z",
-        "fetchedAt": "2026-12-10T07:16:11.918Z",
+        "lastUpdated": "2026-12-10T13:35:13Z",
+        "lastCommit": "2026-12-11T08:18:17Z",
+        "fetchedAt": "2026-12-11T08:47:55.452Z",
         "watchers": 50,
-        "openIssues": 325,
+        "openIssues": 322,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-02-09T21:37:47Z",
-        "lastFetchAttempt": "2026-12-10T07:16:11.660Z"
+        "lastFetchAttempt": "2026-12-11T08:47:55.184Z"
       }
     },
     {
@@ -2615,11 +2615,11 @@
       "koreanSupport": false,
       "tags": [],
       "meta": {
-        "stars": 59099,
-        "forks": 10240,
-        "lastUpdated": "2026-12-10T06:20:06Z",
+        "stars": 59105,
+        "forks": 10242,
+        "lastUpdated": "2026-12-11T08:03:26Z",
         "lastCommit": "2026-11-02T08:38:21Z",
-        "fetchedAt": "2026-12-10T07:16:12.285Z",
+        "fetchedAt": "2026-12-11T08:47:55.852Z",
         "watchers": 417,
         "openIssues": 450,
         "language": "Python",
@@ -2627,7 +2627,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-03-06T14:08:14Z",
-        "lastFetchAttempt": "2026-12-10T07:16:12.018Z"
+        "lastFetchAttempt": "2026-12-11T08:47:55.553Z"
       }
     },
     {
@@ -2654,19 +2654,19 @@
         "typescript"
       ],
       "meta": {
-        "stars": 31252,
-        "forks": 3620,
-        "lastUpdated": "2026-12-10T06:48:23Z",
-        "lastCommit": "2026-12-10T07:16:02Z",
-        "fetchedAt": "2026-12-10T07:16:12.636Z",
-        "watchers": 154,
-        "openIssues": 2612,
+        "stars": 31290,
+        "forks": 3624,
+        "lastUpdated": "2026-12-11T08:20:17Z",
+        "lastCommit": "2026-12-11T08:46:13Z",
+        "fetchedAt": "2026-12-11T08:47:56.201Z",
+        "watchers": 153,
+        "openIssues": 2650,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-06-26T01:37:46Z",
-        "lastFetchAttempt": "2026-12-10T07:16:12.385Z"
+        "lastFetchAttempt": "2026-12-11T08:47:55.952Z"
       }
     },
     {
@@ -2680,19 +2680,19 @@
       "koreanSupport": false,
       "tags": [],
       "meta": {
-        "stars": 9134,
-        "forks": 484,
-        "lastUpdated": "2026-12-09T20:21:42Z",
+        "stars": 9133,
+        "forks": 485,
+        "lastUpdated": "2026-12-10T12:12:13Z",
         "lastCommit": "2026-10-27T09:51:56Z",
-        "fetchedAt": "2026-12-10T07:16:12.928Z",
+        "fetchedAt": "2026-12-11T08:47:56.562Z",
         "watchers": 29,
-        "openIssues": 11,
+        "openIssues": 12,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "develop",
         "createdAt": "2023-02-14T01:23:13Z",
-        "lastFetchAttempt": "2026-12-10T07:16:12.736Z"
+        "lastFetchAttempt": "2026-12-11T08:47:56.301Z"
       }
     },
     {
@@ -2718,7 +2718,7 @@
         "forks": 157,
         "lastUpdated": "2026-12-06T11:52:12Z",
         "lastCommit": "2026-12-09T16:00:16Z",
-        "fetchedAt": "2026-12-10T07:16:13.323Z",
+        "fetchedAt": "2026-12-11T08:47:56.915Z",
         "watchers": 22,
         "openIssues": 22,
         "language": "Python",
@@ -2726,7 +2726,7 @@
         "disabled": false,
         "defaultBranch": "master",
         "createdAt": "2023-06-11T07:43:48Z",
-        "lastFetchAttempt": "2026-12-10T07:16:13.028Z"
+        "lastFetchAttempt": "2026-12-11T08:47:56.663Z"
       }
     },
     {
@@ -2749,7 +2749,7 @@
         "forks": 105,
         "lastUpdated": "2026-12-09T03:54:45Z",
         "lastCommit": "2026-08-13T12:11:19Z",
-        "fetchedAt": "2026-12-10T07:16:13.669Z",
+        "fetchedAt": "2026-12-11T08:47:57.274Z",
         "watchers": 9,
         "openIssues": 18,
         "language": "Python",
@@ -2757,7 +2757,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2026-05-29T10:51:54Z",
-        "lastFetchAttempt": "2026-12-10T07:16:13.423Z"
+        "lastFetchAttempt": "2026-12-11T08:47:57.015Z"
       }
     },
     {
@@ -2775,11 +2775,11 @@
         "text-to-cad"
       ],
       "meta": {
-        "stars": 5955,
+        "stars": 5956,
         "forks": 508,
-        "lastUpdated": "2026-12-10T07:10:06Z",
+        "lastUpdated": "2026-12-11T01:44:03Z",
         "lastCommit": "2026-10-22T07:42:50Z",
-        "fetchedAt": "2026-12-10T07:16:14.027Z",
+        "fetchedAt": "2026-12-11T08:47:57.603Z",
         "watchers": 54,
         "openIssues": 4,
         "language": "Python",
@@ -2787,7 +2787,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2026-08-19T15:31:34Z",
-        "lastFetchAttempt": "2026-12-10T07:16:13.769Z"
+        "lastFetchAttempt": "2026-12-11T08:47:57.374Z"
       }
     },
     {
@@ -2805,19 +2805,19 @@
         "llm-agent"
       ],
       "meta": {
-        "stars": 16911,
+        "stars": 16916,
         "forks": 2208,
-        "lastUpdated": "2026-12-10T06:55:51Z",
-        "lastCommit": "2026-12-05T18:23:20Z",
-        "fetchedAt": "2026-12-10T07:16:14.346Z",
-        "watchers": 119,
-        "openIssues": 72,
+        "lastUpdated": "2026-12-11T05:55:28Z",
+        "lastCommit": "2026-12-10T18:43:57Z",
+        "fetchedAt": "2026-12-11T08:47:57.936Z",
+        "watchers": 118,
+        "openIssues": 79,
         "language": "Python",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2025-05-14T05:23:02Z",
-        "lastFetchAttempt": "2026-12-10T07:16:14.127Z"
+        "lastFetchAttempt": "2026-12-11T08:47:57.704Z"
       }
     },
     {
@@ -2852,19 +2852,19 @@
         "webui"
       ],
       "meta": {
-        "stars": 48049,
-        "forks": 9915,
-        "lastUpdated": "2026-12-10T07:08:29Z",
-        "lastCommit": "2026-12-10T07:16:05Z",
-        "fetchedAt": "2026-12-10T07:16:14.691Z",
-        "watchers": 219,
-        "openIssues": 1011,
+        "stars": 48095,
+        "forks": 9922,
+        "lastUpdated": "2026-12-11T08:41:54Z",
+        "lastCommit": "2026-12-11T08:41:24Z",
+        "fetchedAt": "2026-12-11T08:47:58.264Z",
+        "watchers": 220,
+        "openIssues": 1017,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2023-02-12T01:06:52Z",
-        "lastFetchAttempt": "2026-12-10T07:16:14.446Z"
+        "lastFetchAttempt": "2026-12-11T08:47:58.037Z"
       }
     },
     {
@@ -2889,11 +2889,11 @@
         "vector-database"
       ],
       "meta": {
-        "stars": 1578,
+        "stars": 1581,
         "forks": 206,
-        "lastUpdated": "2026-12-09T13:00:16Z",
-        "lastCommit": "2026-12-09T16:41:24Z",
-        "fetchedAt": "2026-12-10T07:16:15.038Z",
+        "lastUpdated": "2026-12-11T03:12:20Z",
+        "lastCommit": "2026-12-10T16:35:15Z",
+        "fetchedAt": "2026-12-11T08:47:58.862Z",
         "watchers": 5,
         "openIssues": 27,
         "language": "Python",
@@ -2901,7 +2901,7 @@
         "disabled": false,
         "defaultBranch": "main",
         "createdAt": "2022-10-24T04:08:13Z",
-        "lastFetchAttempt": "2026-12-10T07:16:14.792Z"
+        "lastFetchAttempt": "2026-12-11T08:47:58.365Z"
       }
     },
     {
@@ -2934,19 +2934,19 @@
         "openclaw"
       ],
       "meta": {
-        "stars": 6440,
+        "stars": 6441,
         "forks": 824,
-        "lastUpdated": "2026-12-09T14:25:28Z",
-        "lastCommit": "2026-12-10T07:15:31Z",
-        "fetchedAt": "2026-12-10T07:16:15.380Z",
+        "lastUpdated": "2026-12-11T08:00:14Z",
+        "lastCommit": "2026-12-11T08:29:53Z",
+        "fetchedAt": "2026-12-11T08:47:59.185Z",
         "watchers": 56,
-        "openIssues": 12,
+        "openIssues": 14,
         "language": "TypeScript",
         "archived": false,
         "disabled": false,
         "defaultBranch": "dev",
         "createdAt": "2025-02-14T01:56:51Z",
-        "lastFetchAttempt": "2026-12-10T07:16:15.138Z"
+        "lastFetchAttempt": "2026-12-11T08:47:58.961Z"
       }
     }
   ]

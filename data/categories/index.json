@@ -26,7 +26,6 @@
       "order": 2,
       "tools": [
         "openstack",
-        "cloudstack",
         "ray",
         "dask",
         "spark",
@@ -43,9 +42,7 @@
       "description": "대규모 모델 학습에 필요한 고성능 병렬 처리 하드웨어 및 연산 환경",
       "order": 3,
       "tools": [
-        "opencl",
         "rocm",
-        "vulkan",
         "onnx-runtime",
         "tflite",
         "openvino",
@@ -68,7 +65,6 @@
       "order": 4,
       "tools": [
         "codecarbon",
-        "experiment-impact-tracker",
         "carbontracker",
         "zeus"
       ]
@@ -102,11 +98,8 @@
       "description": "데이터 정제, 스키마 검증, 이상/드리프트 탐지, 정합성 확인 등 데이터 품질 관리",
       "order": 2,
       "tools": [
-        "openrefine",
-        "elementary",
         "greatexpectations",
         "soda-core",
-        "apache-griffin",
         "ydata-profiling",
         "pandera",
         "voxel51-fiftyone",
@@ -136,9 +129,7 @@
       "order": 4,
       "tools": [
         "faker",
-        "sdv",
-        "synthea",
-        "ydata-synthetic"
+        "sdv"
       ]
     },
     {
@@ -148,8 +139,6 @@
       "description": "모델 학습에 사용되는 대규모 공개 데이터셋 및 관련 저장소/도구",
       "order": 5,
       "tools": [
-        "common-crawl",
-        "laion-5b",
         "hf-datasets",
         "openml",
         "open-thoughts-open-thoughts",
@@ -431,9 +420,7 @@
       "order": 1,
       "tools": [
         "feast",
-        "hopsworks",
-        "featureform",
-        "openmldb"
+        "hopsworks"
       ]
     },
     {
@@ -443,11 +430,6 @@
       "description": "모델 학습 / 파인튜닝 시 실험 추적 및 버전 관리",
       "order": 2,
       "tools": [
-        "mlflow",
-        "dvc",
-        "clearml",
-        "aim",
-        "sacred",
         "facebookresearch-hydra",
         "polyaxon-polyaxon"
       ]
@@ -461,10 +443,7 @@
       "tools": [
         "apache-tvm",
         "openai-triton",
-        "onnx-runtime",
         "tensorrt",
-        "openvino",
-        "iree",
         "kvcache-ai-ktransformers",
         "lmcache-lmcache",
         "kvcache-ai-mooncake",
@@ -489,7 +468,6 @@
         "pytorch-ao",
         "bitsandbytes",
         "gptq",
-        "neural-compressor",
         "intel-neural-compressor",
         "yoshitomo-matsubara-torchdistill",
         "nota-netspresso-pynetspresso"
@@ -504,8 +482,6 @@
       "tools": [
         "peft",
         "litgpt",
-        "adapters",
-        "ray-tune",
         "unsloth",
         "axolotl",
         "llama-factory",
@@ -521,11 +497,8 @@
       "description": "모델/파이프라인 생성, Hyper Parameter 최적화(HPO) 등 모델 개발 과정 자동화",
       "order": 6,
       "tools": [
-        "auto-sklearn",
         "autogluon",
         "optuna",
-        "tpot",
-        "hyperopt",
         "nni",
         "autokeras",
         "meta-pytorch-botorch",
@@ -539,11 +512,9 @@
       "description": "여러 클라이언트/엣지 장치 등에서 데이터 이동 없이 중앙 서버를 통해 학습하는 연합 학습",
       "order": 7,
       "tools": [
-        "fedml",
         "flower",
         "fate",
         "pysyft",
-        "tensorflow-federated",
         "nvflare"
       ]
     },
@@ -554,11 +525,8 @@
       "description": "여러 서버/노드를 활용해 병렬화된 학습을 통해 학습 속도/확장성를 높이는 프레임워크",
       "order": 8,
       "tools": [
-        "horovod",
         "deepspeed",
         "colossalai",
-        "determined",
-        "ray-train",
         "megatron-lm",
         "kubeflow-trainer",
         "run-house-kubetorch",
@@ -575,12 +543,8 @@
       "description": "에이전트 학습, 문장 생성, 이미지 생성 등 다양한 핵심 알고리즘",
       "order": 9,
       "tools": [
-        "openai-baselines",
-        "catalyst",
         "torchrl",
-        "ray-rllib",
         "verl",
-        "trl",
         "gymnasium",
         "slime",
         "dlr-rm-stable-baselines3",
@@ -713,7 +677,6 @@
       "order": 2,
       "tools": [
         "evidently-ai",
-        "whylogs",
         "mlflow",
         "wandb",
         "clearml",
@@ -737,9 +700,6 @@
       "description": "AI 시스템 전체(E2E) 또는 모듈의 전반적인 성능을 테스트 및 평가",
       "order": 3,
       "tools": [
-        "ragas",
-        "trulens",
-        "deepeval",
         "open-compass-opencompass",
         "lightning-ai-torchmetrics",
         "upstageai-evalverse",
@@ -800,7 +760,6 @@
         "mem0",
         "cognee",
         "letta",
-        "memary",
         "txtai",
         "memorilabs-memori",
         "volcengine-openviking",
@@ -838,11 +797,7 @@
       "description": "프롬프트 엔지니어링 및 성능 평가 / A/B 테스트 / 버전 관리",
       "order": 7,
       "tools": [
-        "promptfoo",
-        "dspy",
         "promptflow",
-        "prompttools",
-        "openprompt",
         "litellm",
         "fission-ai-openspec",
         "guidance-ai-guidance",
@@ -859,10 +814,6 @@
       "description": "특정 하드웨어(PC, 모바일 등)에 최적화하여 모델을 실시간으로 서빙 및 추론할 수 있도록 하는 런타임",
       "order": 8,
       "tools": [
-        "ollama",
-        "llama-cpp",
-        "mlc-llm",
-        "mnn",
         "ncnn",
         "cactus-compute-cactus",
         "blaizzy-mlx-vlm",
@@ -885,10 +836,6 @@
       "description": "서버나 클러스터 등에서 실시간 모델 서비스를 위한 고성능 서빙 / 추론 엔진",
       "order": 9,
       "tools": [
-        "ray-serve",
-        "vllm",
-        "triton-inference-server",
-        "bentoml",
         "kserve",
         "kubeflow",
         "metaflow",
@@ -907,7 +854,8 @@
         "internlm-lmdeploy",
         "llm-d-llm-d",
         "starlightsearch-embedanything",
-        "exo-explore-exo"
+        "exo-explore-exo",
+        "mini-sglang"
       ]
     },
     {
@@ -1014,7 +962,6 @@
         "dspy",
         "gradio",
         "streamlit",
-        "ragflow",
         "browser-use",
         "assafelovic-gpt-researcher",
         "intelligent-internet-ii-agent",
@@ -1048,8 +995,7 @@
       "order": 1,
       "tools": [
         "openrlhf",
-        "safe-rlhf",
-        "snort"
+        "safe-rlhf"
       ]
     },
     {

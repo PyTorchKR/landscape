@@ -13,24 +13,8 @@ body:
     id: github_url
     attributes:
       label: "GitHub Repository URL"
-      description: "Enter the URL of the GitHub repository to add. For a model or dataset that is only on HuggingFace, you can enter the HuggingFace URL. In that case, you must fill in the description below."
+      description: "Enter the URL of the GitHub repository to add. For a Hugging Face model, dataset, or collection, enter its URL. Models and datasets require a description."
       placeholder: "https://github.com/owner/repo"
-    validations:
-      required: true
-
-  - type: dropdown
-    id: module_id
-    attributes:
-      label: "Module"
-      description: "Select the module that the project belongs to"
-      options:
-        - "infra-computing (Infra & Computing)"
-        - "data-storage (Data & Storage)"
-        - "model-algorithm (Model & Algorithm)"
-        - "training-inference (Training & Inference)"
-        - "platform-mlops (Platform & MLOps)"
-        - "application-service (Application & Service)"
-        - "security-governance (Security & Governance)"
     validations:
       required: true
 
@@ -38,63 +22,63 @@ body:
     id: category_id
     attributes:
       label: "Category"
-      description: "Select the category of the project"
+      description: "Select one category. Each option shows its parent module."
       options:
         # Infra & Computing
-        - "container-orchestration (Container & Orchestration)"
-        - "distributed-cloud (Distributed Cloud Infra)"
-        - "ai-accelerator (AI Accelerator (GPU/NPU))"
-        - "sustainable-ai (Sustainable AI Infra)"
+        - "container-orchestration (Infra & Computing / Container & Orchestration)"
+        - "distributed-cloud (Infra & Computing / Distributed Cloud Infra)"
+        - "ai-accelerator (Infra & Computing / AI Accelerator (GPU/NPU))"
+        - "sustainable-ai (Infra & Computing / Sustainable AI Infra)"
         # Data & Storage
-        - "vector-db (Vector Database)"
-        - "data-quality (Data Quality)"
-        - "data-labeling (Data Labeling)"
-        - "synthetic-data (Synthetic Data)"
-        - "datasets-tools (Datasets & Tools)"
-        - "catalog-lineage (Catalog & Lineage)"
-        - "etl-workflow (ETL & Workflow)"
+        - "vector-db (Data & Storage / Vector Database)"
+        - "data-quality (Data & Storage / Data Quality)"
+        - "data-labeling (Data & Storage / Data Labeling)"
+        - "synthetic-data (Data & Storage / Synthetic Data)"
+        - "datasets-tools (Data & Storage / Datasets & Tools)"
+        - "catalog-lineage (Data & Storage / Catalog & Lineage)"
+        - "etl-workflow (Data & Storage / ETL & Workflow)"
         # Model & Algorithm
-        - "llm (Large Language Model (LLM))"
-        - "vision-model (Vision Model)"
-        - "embedding-model (Embedding Model)"
-        - "multimodal (Multimodal Model)"
-        - "time-series-model (Time Series Model)"
-        - "decision-model (Decision Model)"
+        - "llm (Model & Algorithm / Large Language Model (LLM))"
+        - "vision-model (Model & Algorithm / Vision Model)"
+        - "embedding-model (Model & Algorithm / Embedding Model)"
+        - "multimodal (Model & Algorithm / Multimodal Model)"
+        - "time-series-model (Model & Algorithm / Time Series Model)"
+        - "decision-model (Model & Algorithm / Decision Model)"
         # Training & Inference
-        - "feature-store (Feature Store)"
-        - "experiment-tracking (Experiment Tracking)"
-        - "inference-optimization (Inference Optimization)"
-        - "model-compression (Model Compression)"
-        - "fine-tuning (Fine-tuning)"
-        - "automl-hpo (AutoML / HPO)"
-        - "federated-learning (Federated Learning)"
-        - "distributed-training (Distributed Training)"
-        - "reinforcement-learning (Reinforcement Learning)"
-        - "deep-learning-framework (Deep Learning Framework)"
+        - "feature-store (Training & Inference / Feature Store)"
+        - "experiment-tracking (Training & Inference / Experiment Tracking)"
+        - "inference-optimization (Training & Inference / Inference Optimization)"
+        - "model-compression (Training & Inference / Model Compression)"
+        - "fine-tuning (Training & Inference / Fine-tuning)"
+        - "automl-hpo (Training & Inference / AutoML / HPO)"
+        - "federated-learning (Training & Inference / Federated Learning)"
+        - "distributed-training (Training & Inference / Distributed Training)"
+        - "reinforcement-learning (Training & Inference / Reinforcement Learning)"
+        - "deep-learning-framework (Training & Inference / Deep Learning Framework)"
         # Platform & MLOps
-        - "agent-orchestration (Agent Orchestration)"
-        - "llmops-observability (LLMOps & Observability)"
-        - "testing-evaluation (Testing & Evaluation)"
-        - "interoperability (Agent & Tool Interop)"
-        - "memory-knowledge (Memory & Knowledge Graph)"
-        - "rag-graphrag (RAG & GraphRAG)"
-        - "prompt-management (Prompt Management)"
-        - "on-device-runtime (On-device Runtime)"
-        - "model-serving (Model Serving)"
+        - "agent-orchestration (Platform & MLOps / Agent Orchestration)"
+        - "llmops-observability (Platform & MLOps / LLMOps & Observability)"
+        - "testing-evaluation (Platform & MLOps / Testing & Evaluation)"
+        - "interoperability (Platform & MLOps / Agent & Tool Interop)"
+        - "memory-knowledge (Platform & MLOps / Memory & Knowledge Graph)"
+        - "rag-graphrag (Platform & MLOps / RAG & GraphRAG)"
+        - "prompt-management (Platform & MLOps / Prompt Management)"
+        - "on-device-runtime (Platform & MLOps / On-device Runtime)"
+        - "model-serving (Platform & MLOps / Model Serving)"
         # Application & Service
-        - "ai-chatbot (AI Chatbot & Assistant)"
-        - "content-generation (Content Generation)"
-        - "recommendation-search (Recommendation & Search)"
-        - "industry-solutions (Industry AI Solutions)"
-        - "autonomous-agent (Autonomous Agent)"
+        - "ai-chatbot (Application & Service / AI Chatbot & Assistant)"
+        - "content-generation (Application & Service / Content Generation)"
+        - "recommendation-search (Application & Service / Recommendation & Search)"
+        - "industry-solutions (Application & Service / Industry AI Solutions)"
+        - "autonomous-agent (Application & Service / Autonomous Agent)"
         # Security & Governance
-        - "alignment (AI Alignment)"
-        - "security-testing (Security Testing & Red Team)"
-        - "guardrails (Guardrails & Policy Engine)"
-        - "xai (Explainable AI (XAI))"
-        - "fairness-bias (Fairness & Bias Detection)"
-        - "data-privacy (Data Privacy)"
-        - "governance (AI Governance)"
+        - "alignment (Security & Governance / AI Alignment)"
+        - "security-testing (Security & Governance / Security Testing & Red Team)"
+        - "guardrails (Security & Governance / Guardrails & Policy Engine)"
+        - "xai (Security & Governance / Explainable AI (XAI))"
+        - "fairness-bias (Security & Governance / Fairness & Bias Detection)"
+        - "data-privacy (Security & Governance / Data Privacy)"
+        - "governance (Security & Governance / AI Governance)"
     validations:
       required: true
 
@@ -116,5 +100,5 @@ body:
           required: true
         - label: "The GitHub repository (or HuggingFace page) is public"
           required: true
-        - label: "The module and category selected above are correct"
+        - label: "The selected category describes the main purpose of the project"
           required: true

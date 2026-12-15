@@ -23,25 +23,19 @@ function deriveColors(base: string) {
 
 interface ModuleSectionProps {
   module: ModuleWithCategories
-  dimmed: boolean
+  onCategorySelect: (id: string) => void
   t: Translations
   resolvedTheme: ResolvedTheme
 }
 
-export default function ModuleSection({ module, dimmed, t, resolvedTheme }: ModuleSectionProps) {
+export default function ModuleSection({ module, onCategorySelect, t, resolvedTheme }: ModuleSectionProps) {
   const baseColor = moduleColors[module.id] ?? '#9E9E9E'
   const colors = deriveColors(baseColor)
-  const colCount = Math.min(module.categoryItems.length, 4)
 
   return (
     <div
       className="rounded-lg overflow-hidden border-2 transition-all duration-300"
-      style={{
-        borderColor: colors.border,
-        opacity: dimmed ? 0.35 : 1,
-        filter: dimmed ? 'saturate(0.3)' : 'none',
-        transform: dimmed ? 'scale(0.98)' : 'scale(1)',
-      }}
+      style={{ borderColor: colors.border }}
     >
       {/* Module header */}
       <div
@@ -59,19 +53,20 @@ export default function ModuleSection({ module, dimmed, t, resolvedTheme }: Modu
         className="p-3 grid gap-3"
         style={{
           backgroundColor: resolvedTheme === 'dark' ? colors.bgDark : colors.bg,
-          gridTemplateColumns: `repeat(${colCount}, minmax(0, 1fr))`,
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
         }}
       >
         {module.categoryItems.map((category) => (
           <div key={category.id}>
-            <p
-              className="text-xs font-semibold text-gray-500 dark:text-gray-400 mb-1.5 pb-1 border-b"
+            <button
+              onClick={() => onCategorySelect(category.id)}
+              className="w-full text-left text-sm font-semibold text-gray-700 dark:text-gray-200 mb-1.5 pb-1 border-b hover:underline"
               style={{ borderColor: colors.border }}
             >
               {t.categoryName(category.id, category.name)}
               <span className="font-normal ml-1">({category.toolItems.length})</span>
-            </p>
-            <div className="flex flex-wrap gap-1">
+            </button>
+            <div className="grid gap-1.5" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 172px), 1fr))' }}>
               {category.toolItems.map((tool) => (
                 <ToolCard key={tool.id} tool={tool} />
               ))}

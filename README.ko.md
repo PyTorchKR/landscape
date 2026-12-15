@@ -20,10 +20,22 @@ Opensource AI Landscape는 AI와 관련된 오픈소스 프로젝트를 한눈�
 - **Commit time based color**: 최근 활발한 프로젝트를 한눈에 확인
 - **Multi-language**: 한국어 / English 지원
 
+## 하위 분류 찾기
+
+상단의 [하위 분류 버튼](docs/images/categories-ko.png)을 누르면 7개 대분류에 속한 48개 하위 분류와 등록 건수가 나옵니다.
+검색어와 국내 보기 설정이 건수에 반영됩니다. 같은 저장소가 여러 분류에 등록된 경우에는 각 항목을 따로 셉니다.
+트리맵에서 제목을 표시할 공간이 부족한 분류도 목록에서 선택할 수 있습니다.
+
+- 분류 목록이나 트리맵·그리드의 분류 제목을 누르면 해당 분류의 프로젝트만 표시됩니다. 상단의 ×를 누르면 이전 대분류 선택으로 돌아갑니다.
+- 검색창에 프로젝트 이름, 저장소 주소, 설명, 태그 또는 한·영 분류명을 입력하세요. 칸이 너무 작아 프로젝트 이름이 안 보이면 그리드로 바꾸세요.
+- 국내 대규모 언어 모델 목록을 공유하려면 주소 끝에 `?scope=kr&category=llm`을 붙이세요. 주소에는 검색어와 대분류 선택이 저장되지 않습니다.
+
 ## 프로젝트 추가 요청
 
 AI 관련 오픈소스 프로젝트를 추가하고 싶으시다면, [프로젝트 추가 요청 이슈](https://github.com/PyTorchKR/landscape/issues/new?template=add-project.yml)를 생성해 주세요.
-저장소 URL, 모듈, 카테고리를 선택하면 관리자가 검토한 뒤 아래 명령어로 등재합니다.
+먼저 저장소 주소로 검색해 이미 등록된 프로젝트인지 확인해 주세요.
+이슈에는 저장소 주소를 입력하고 주된 용도에 맞는 하위 분류 하나를 선택합니다.
+각 선택지에는 상위 대분류도 표시됩니다. 승인 시 대분류는 하위 분류에 따라 자동으로 정해집니다.
 
 ## 관리자 명령어
 
@@ -32,7 +44,7 @@ AI 관련 오픈소스 프로젝트를 추가하고 싶으시다면, [프로젝�
 
 | 명령어 | 동작 |
 |---|---|
-| `/approve` | 이슈 본문의 저장소 URL, 모듈, 카테고리 그대로 등재 |
+| `/approve` | 이슈의 저장소 URL과 하위 분류로 등재. 이전 양식에 대분류가 있으면 일치 여부도 확인 |
 | `/approve <moduleId> <categoryId>` | 저장소 URL은 이슈 본문에서 읽고, 분류만 지정한 값으로 바꿔 등재 |
 | `/approve <owner/repo> <moduleId> <categoryId>` | 저장소와 분류를 모두 지정해 등재 (이슈 본문 형식과 무관) |
 
@@ -53,6 +65,16 @@ AI 관련 오픈소스 프로젝트를 추가하고 싶으시다면, [프로젝�
 
 실패하면 이슈에 워크플로 로그 링크가 달립니다. 흔한 원인은 이미 등록된 프로젝트, 모듈과 카테고리 불일치, 비공개 또는 존재하지 않는 저장소입니다.
 모듈 ID와 카테고리 ID는 [`data/modules/index.json`](data/modules/index.json), [`data/categories/index.json`](data/categories/index.json)에서 확인할 수 있습니다.
+
+### 등록 전 점검
+
+1. `pnpm check-data`로 분류와 프로젝트 ID, 이슈 양식, 한·영 표시 이름이 일치하는지 확인합니다. 이 명령은 외부 조회 없이 저장된 데이터를 읽습니다.
+2. 결과에서 같은 주소를 쓰는 항목, 최근 조회 실패, 보관 또는 비활성 상태를 검토합니다. 이 항목들은 자동으로 삭제되지 않습니다.
+3. 아래 개발 명령어의 `pnpm add-tool`에 `--dry-run`을 붙이면 파일을 변경하지 않고 등록할 내용과 중복 여부를 확인할 수 있습니다. 새 주소는 GitHub 또는 Hugging Face에서 조회합니다.
+
+각 프로젝트 ID에는 한 개의 기본 분류를 지정합니다. 프로젝트의 `moduleId`는 파일 경로와 일치해야 합니다.
+`categoryId`는 해당 대분류에 속해야 하며, 같은 프로젝트 ID가 해당 하위 분류의 `tools`에 한 번만 있어야 합니다.
+승인 작업은 커밋 전에 이 관계를 검사합니다.
 
 ### 사이트 다시 빌드하기
 
@@ -89,10 +111,12 @@ pnpm dev
 | 명령어 | 설명 |
 |---|---|
 | `pnpm dev` | 로컬 개발 서버 실행 |
+| `pnpm check-data` | 분류와 등록 데이터 점검 및 검토 대상 출력 |
+| `pnpm test` | 데이터 점검과 프로젝트 등록·갱신 테스트 실행 |
 | `pnpm build` | 타입 검사 후 `dist/`로 프로덕션 빌드 |
 | `pnpm preview` | 빌드 결과 미리보기 |
 | `GITHUB_TOKEN=... pnpm update-stars` | 등록된 모든 프로젝트의 Stars, Forks, 최근 커밋 정보 갱신 (HuggingFace 항목은 Likes, Downloads) |
-| `GITHUB_TOKEN=... pnpm add-tool -- --github-url <url> --module-id <id> --category-id <id> [--description <text>] [--region KR]` | 프로젝트 1개를 로컬에서 직접 추가 (`/approve`가 내부적으로 사용). `<url>`은 GitHub 또는 HuggingFace URL |
+| `GITHUB_TOKEN=... pnpm add-tool -- --github-url <url> --module-id <id> --category-id <id> [--description <text>] [--region KR] [--dry-run]` | 프로젝트 1개를 로컬에서 직접 추가 (`/approve`가 내부적으로 사용). `<url>`은 GitHub 또는 HuggingFace URL |
 
 ### 데이터 구조
 

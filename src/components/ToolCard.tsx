@@ -17,17 +17,17 @@ function formatStars(stars: number): string {
 
 const tierStyles: Record<SizeTier, { card: string; avatar: string; name: string }> = {
   lg: {
-    card: 'w-28 h-14 border-2 border-blue-400 shadow-md hover:shadow-lg',
+    card: 'border-2 border-blue-400 shadow-md hover:shadow-lg',
     avatar: 'w-8 h-8 text-sm bg-blue-500',
     name: 'text-xs font-bold',
   },
   md: {
-    card: 'w-24 h-12 border border-gray-300 dark:border-gray-600 shadow hover:shadow-md',
+    card: 'border border-gray-300 dark:border-gray-600 shadow hover:shadow-md',
     avatar: 'w-7 h-7 text-xs bg-purple-500',
     name: 'text-xs font-medium',
   },
   sm: {
-    card: 'w-20 h-11 border border-gray-200 dark:border-gray-600 shadow-sm hover:shadow',
+    card: 'border border-gray-200 dark:border-gray-600 shadow-sm hover:shadow',
     avatar: 'w-6 h-6 text-xs bg-gray-400',
     name: 'text-xs',
   },
@@ -61,7 +61,7 @@ export default function ToolCard({ tool }: ToolCardProps) {
         title={`${kr ? '[KR] ' : ''}${tool.name}\n${tool.description}\n${scoreIcon} ${score ? score.toLocaleString() : 'N/A'} • ${tool.license}`}
         className={`
           ${styles.card}
-          flex items-center gap-1.5 p-1.5 rounded-md
+          flex items-center gap-2 p-2 rounded-md w-full h-full
           bg-white dark:bg-gray-800 cursor-pointer transition-all duration-150
           hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-400
           disabled:opacity-50 disabled:cursor-not-allowed
@@ -80,7 +80,7 @@ export default function ToolCard({ tool }: ToolCardProps) {
 
         {/* Info */}
         <span className="flex flex-col min-w-0 text-left">
-          <span className={`${styles.name} truncate leading-tight text-gray-800 dark:text-gray-200`}>
+          <span className={`${styles.name} break-words leading-tight text-gray-800 dark:text-gray-200`}>
             {tool.name}
           </span>
           {score ? (

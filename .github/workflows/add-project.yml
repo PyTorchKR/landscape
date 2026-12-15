@@ -57,88 +57,9 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const body = context.payload.issue.body ?? ''
-
-            // Section headers come from the issue template. Accept the current English
-            // headers and the Korean headers that older issues still use.
-
-            // Extract github_url from body (template format)
-            const urlMatch = body.match(/### (?:GitHub Repository URL|GitHub 저장소 URL)\s*\n+(.+)/m)
-            let githubUrl = urlMatch?.[1]?.trim()
-
-            // Fallback: legacy body formats like "- **GitHub URL**: https://..."
-            if (!githubUrl) {
-              const legacyUrl = body.match(/GitHub\s*URL[^\n]*?(https?:\/\/github\.com\/[^\s<>)\]]+)/i)
-              githubUrl = legacyUrl?.[1]?.trim()
-            }
-
-            // Extract module_id (first word before space/parenthesis)
-            const moduleMatch = body.match(/### (?:Module|분류 \(모듈\))\s*\n+([^\s(]+)/)
-            let moduleId = moduleMatch?.[1]?.trim()
-
-            // Extract category_id (first word before space/parenthesis)
-            const catMatch = body.match(/### (?:Category|카테고리)\s*\n+([^\s(]+)/)
-            let categoryId = catMatch?.[1]?.trim()
-
-            // Extract optional description
-            const descMatch = body.match(/### (?:Description \(optional\)|설명 \(선택\))\s*\n+([\s\S]+?)(?:\n###|$)/)
-            // GitHub issue forms write "_No response_" for an empty optional field.
-            const rawDescription = descMatch?.[1]?.trim()
-            const description = rawDescription === '_No response_' ? '' : rawDescription
-
-            // Override from /approve comment.
-            // Supported forms (most specific first):
-            //   /approve <owner/repo> <moduleId> <categoryId>   ← full override (works with any body format)
-            //   /approve <moduleId> <categoryId>                ← module/category override (URL still from body)
-            //   /approve                                        ← no override
-            const commentBody = (context.payload.comment.body ?? '').trim().split('\n')[0]
-            const threeArg = commentBody.match(/^\/approve\s+([\w.-]+\/[\w.-]+)\s+(\S+)\s+(\S+)/)
-            if (threeArg) {
-              githubUrl = `https://github.com/${threeArg[1]}`
-              moduleId = threeArg[2]
-              categoryId = threeArg[3]
-              core.info(`Full override: ${githubUrl} | ${moduleId} → ${categoryId}`)
-            } else {
-              const twoArg = commentBody.match(/^\/approve\s+(\S+)\s+(\S+)/)
-              if (twoArg) {
-                moduleId = twoArg[1]
-                categoryId = twoArg[2]
-                core.info(`Module/category override: ${moduleId} → ${categoryId}`)
-              }
-            }
-
-            if (!githubUrl || !moduleId || !categoryId) {
-              core.setFailed(`Could not parse issue body. URL: ${githubUrl}, Module: ${moduleId}, Category: ${categoryId}`)
-              return
-            }
-
-            core.setOutput('github_url', githubUrl)
-            core.setOutput('module_id', moduleId)
-            core.setOutput('category_id', categoryId)
-            core.setOutput('description', description ?? '')
-
-      - name: Validate module-category mapping
-        uses: actions/github-script@v7
-        env:
-          MODULE_ID: ${{ steps.parse.outputs.module_id }}
-          CATEGORY_ID: ${{ steps.parse.outputs.category_id }}
-        with:
-          script: |
-            const fs = require('fs')
-            const modules = JSON.parse(fs.readFileSync('data/modules/index.json', 'utf8'))
-            const moduleId = process.env.MODULE_ID
-            const categoryId = process.env.CATEGORY_ID
-
-            const mod = modules.modules.find(m => m.id === moduleId)
-            if (!mod) {
-              core.setFailed(`Unknown module: ${moduleId}`)
-              return
-            }
-            if (!mod.categories.includes(categoryId)) {
-              core.setFailed(`Category "${categoryId}" does not belong to module "${moduleId}".\nValid categories: ${mod.categories.join(', ')}`)
-              return
-            }
-            core.info(`Mapping ${moduleId} -> ${categoryId} is valid`)
+            const parseIssue = require('./scripts/parse-issue.cjs')
+            const fields = parseIssue(context.payload.issue.body ?? '', context.payload.comment.body)
+            for (const [key, value] of Object.entries(fields)) core.setOutput(key, value)
 
       - name: Add tool, commit and push
         run: |
@@ -160,6 +81,7 @@ jobs:
             git fetch origin "$BRANCH"
             git reset --hard "origin/$BRANCH"
             pnpm run add-tool -- "${ARGS[@]}"
+            pnpm run check-data
             git add data
             git commit -m "feat: add $TOOL_GITHUB_URL (closes #$ISSUE_NUMBER)"
             if git push origin "HEAD:$BRANCH"; then
@@ -188,6 +110,10 @@ jobs:
       - name: Comment success on issue
         if: success()
         uses: actions/github-script@v7
+        env:
+          TOOL_GITHUB_URL: ${{ steps.parse.outputs.github_url }}
+          TOOL_MODULE_ID: ${{ steps.parse.outputs.module_id }}
+          TOOL_CATEGORY_ID: ${{ steps.parse.outputs.category_id }}
         with:
           script: |
             await github.rest.issues.createComment({
@@ -195,9 +121,9 @@ jobs:
               repo: context.repo.repo,
               issue_number: context.issue.number,
               body: `The project was added.\n\n` +
-                    `- **URL**: ${{ steps.parse.outputs.github_url }}\n` +
-                    `- **Module**: ${{ steps.parse.outputs.module_id }}\n` +
-                    `- **Category**: ${{ steps.parse.outputs.category_id }}\n\n` +
+                    `- **URL**: ${process.env.TOOL_GITHUB_URL}\n` +
+                    `- **Module**: ${process.env.TOOL_MODULE_ID}\n` +
+                    `- **Category**: ${process.env.TOOL_CATEGORY_ID}\n\n` +
                     `It will appear on the [Opensource AI Landscape](https://landscape.pytorch.kr) after the next deployment.`
             })
             // Only attempt to close the issue if it is still open.

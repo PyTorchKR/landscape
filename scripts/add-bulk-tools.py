@@ -502,7 +502,7 @@ def load_json(path):
 
 def save_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=4)
+        json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
 
@@ -511,8 +511,15 @@ def main():
     tools_base = os.path.join(base, "data", "tools")
     categories_path = os.path.join(base, "data", "categories", "index.json")
 
-    # Load categories
+    # Validate the whole batch before writing any module.
     categories_data = load_json(categories_path)
+    categories = {c["id"]: c for c in categories_data["categories"]}
+    modules = load_json(os.path.join(base, "data", "modules", "index.json"))
+    allowed = {m["id"]: m["categories"] for m in modules["modules"]}
+    for tool in NEW_TOOLS:
+        mid, cid = tool["moduleId"], tool["categoryId"]
+        if cid not in allowed.get(mid, []) or categories.get(cid, {}).get("moduleId") != mid:
+            raise ValueError(f"Invalid module/category for {tool['id']}: {mid}/{cid}")
 
     # Collect existing GitHub URLs to avoid duplicates
     existing_urls = set()
@@ -542,6 +549,7 @@ def main():
             continue
 
         data = load_json(tools_path)
+        initial_count = len(data["tools"])
 
         for tool in tools:
             url_lower = tool.get("githubUrl", "").lower().rstrip("/")
@@ -556,18 +564,17 @@ def main():
 
             # Update categories/index.json
             cat_id = tool["categoryId"]
-            for cat in categories_data["categories"]:
-                if cat["id"] == cat_id:
-                    if tool["id"] not in cat["tools"]:
-                        cat["tools"].append(tool["id"])
-                    break
+            if tool["id"] not in categories[cat_id]["tools"]:
+                categories[cat_id]["tools"].append(tool["id"])
 
             print(f"✓ Added: {tool['name']} → {module_id}/{cat_id}")
             added += 1
 
-        save_json(tools_path, data)
+        if len(data["tools"]) != initial_count:
+            save_json(tools_path, data)
 
-    save_json(categories_path, categories_data)
+    if added:
+        save_json(categories_path, categories_data)
 
     print(f"\n✅ Done! Added: {added}, Skipped: {skipped}")
 

@@ -8,7 +8,7 @@ import ScopeToggle from './components/ScopeToggle'
 import { getModules, getCategories, getTools } from './services/dataService'
 import { useI18n } from './i18n/useI18n'
 import { useTheme, ThemeSetting } from './theme/useTheme'
-import { inScope } from './utils/toolInfo'
+import { groupProjects, visibleGroups } from './utils/landscape'
 import type { Scope } from './types'
 
 const modules = getModules()
@@ -27,15 +27,25 @@ export default function App() {
   const [view, setView] = useState<'grid' | 'treemap'>('treemap')
   const [legendAnchor, setLegendAnchor] = useState<DOMRect | null>(null)
   const [scope, setScope] = useState<Scope>(getInitialScope)
+  const [search, setSearch] = useState('')
+  const [categoryId, setCategoryId] = useState(() => {
+    const id = new URLSearchParams(window.location.search).get('category')
+    return categories.some(c => c.id === id) ? id : null
+  })
+  const category = categories.find(c => c.id === categoryId)
 
   useEffect(() => {
     const url = new URL(window.location.href)
     if (scope === 'kr') url.searchParams.set('scope', 'kr')
     else url.searchParams.delete('scope')
+    if (categoryId) url.searchParams.set('category', categoryId)
+    else url.searchParams.delete('category')
     window.history.replaceState(null, '', url)
-  }, [scope])
+  }, [scope, categoryId])
 
-  const scopedTools = useMemo(() => tools.filter(tool => inScope(tool, scope)), [scope])
+  const groups = useMemo(() => groupProjects(modules, categories, tools, scope, search), [scope, search])
+  const visible = useMemo(() => visibleGroups(groups, selectedModules, categoryId), [groups, selectedModules, categoryId])
+  const visibleCount = visible.reduce((total, m) => total + m.toolCount, 0)
 
   const { locale, setLocale, t } = useI18n()
   const { setting: themeSetting, resolved: resolvedTheme, setSetting: setThemeSetting } = useTheme()
@@ -53,35 +63,55 @@ export default function App() {
     })
   }
 
-  const visibleCount = useMemo(() => {
-    return scopedTools.filter(tool => {
-      const cat = categories.find(c => c.id === tool.categoryId)
-      if (!cat) return false
-      return selectedModules.has(cat.moduleId)
-    }).length
-  }, [selectedModules, scopedTools])
+  function resetFilters() {
+    setSelectedModules(allModuleIds)
+    setCategoryId(null)
+    setSearch('')
+  }
+
+  function selectCategory(id: string | null) {
+    setCategoryId(id === categoryId ? null : id)
+    window.scrollTo(0, 0)
+  }
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 flex flex-col">
       {/* Header */}
       <header className="bg-white dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
-        <div className="max-w-screen-xl mx-auto px-4 py-2 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <h1 className="text-lg font-bold text-gray-900 dark:text-white">
+        <div className="max-w-screen-2xl mx-auto px-3 sm:px-5 py-2 flex flex-wrap items-center gap-2 sm:gap-4">
+          <div className="flex items-center gap-3 flex-1 sm:flex-none">
+            <h1 className="text-sm sm:text-lg font-bold text-gray-900 dark:text-white">
               🗺️ Opensource AI Landscape{scope === 'kr' && ' (Korea🇰🇷)'}
             </h1>
-            <span className="text-xs text-gray-400 dark:text-gray-500">
+            <span className="hidden xl:inline text-xs text-gray-500 dark:text-gray-400">
               {t.subtitle}
             </span>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="order-last md:order-none flex items-center gap-3 w-full md:w-auto md:flex-1 md:max-w-md md:ml-auto">
+            <label className="relative flex-1">
+              <svg aria-hidden="true" className="absolute left-3 top-2.5 text-gray-400" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+              </svg>
+              <input
+                type="search" value={search} onChange={e => setSearch(e.target.value)}
+                placeholder={t.search} aria-label={t.search}
+                className="w-full pl-9 pr-3 py-2 rounded-lg text-xs bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </label>
+            <span aria-live="polite" className="text-xs font-medium text-gray-600 dark:text-gray-300 tabular-nums">
+              {t.projectCount(visibleCount)}
+            </span>
+          </div>
+          <div className="flex items-center gap-2 ml-auto md:ml-0">
             <a
               href="https://github.com/PyTorchKR/landscape/issues/new?template=add-project.yml"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs px-3 py-1.5 bg-gray-900 dark:bg-gray-600 text-white rounded-md hover:bg-gray-700 dark:hover:bg-gray-500 transition-colors"
+              aria-label={t.submitProject}
+              className="text-xs px-2 sm:px-3 py-1.5 bg-gray-900 dark:bg-gray-600 text-white rounded-md hover:bg-gray-700 dark:hover:bg-gray-500 transition-colors"
             >
-              {t.submitProject}
+              <span aria-hidden="true" className="sm:hidden text-lg leading-5">+</span>
+              <span className="hidden sm:inline">{t.submitProject}</span>
             </a>
             <HeaderActions
               locale={locale}
@@ -95,34 +125,36 @@ export default function App() {
 
       {/* Filter bar */}
       <FilterBar
-        modules={modules}
+        groups={groups}
+        category={category}
+        onCategorySelect={selectCategory}
+        onReset={resetFilters}
         selectedModules={selectedModules}
         onModuleToggle={handleModuleToggle}
-        visibleCount={visibleCount}
         view={view}
         onViewChange={setView}
         t={t}
       />
 
       {/* Main content */}
-      <main className={`flex-1 w-full ${view === 'grid' ? 'max-w-screen-xl mx-auto px-4 py-4' : 'px-2 py-2'}`}>
-        {view === 'grid' ? (
+      <main className={`flex-1 w-full ${view === 'grid' ? 'max-w-screen-xl mx-auto px-4 py-4' : 'flex flex-col px-2 py-2'}`}>
+        {!visibleCount ? (
+          <div className="text-center py-20 text-gray-600 dark:text-gray-300">
+            <p className="text-lg font-medium">{t.noResults}</p>
+            <p className="text-sm mt-1">{t.noResultsHint}</p>
+            <button onClick={resetFilters} className="mt-3 text-sm underline">{t.reset}</button>
+          </div>
+        ) : view === 'grid' ? (
           <LandscapeGrid
-            modules={modules}
-            categories={categories}
-            tools={scopedTools}
-            searchQuery=""
-            selectedModules={selectedModules}
+            groups={visible}
+            onCategorySelect={selectCategory}
             t={t}
             resolvedTheme={resolvedTheme}
           />
         ) : (
           <TreemapView
-            modules={modules}
-            categories={categories}
-            tools={scopedTools}
-            searchQuery=""
-            selectedModules={selectedModules}
+            groups={visible}
+            onCategorySelect={selectCategory}
             scope={scope}
             locale={locale}
             t={t}
@@ -132,7 +164,7 @@ export default function App() {
 
       {/* Footer */}
       <footer className="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-auto">
-        <div className="max-w-screen-xl mx-auto px-4 py-2 flex items-center justify-between text-xs text-gray-400">
+        <div className="max-w-screen-2xl mx-auto px-3 sm:px-5 py-2 flex flex-wrap gap-2 items-center justify-between text-xs text-gray-400">
           <a href="https://pytorch.kr" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 dark:hover:text-gray-300 transition-colors">
             {t.footerOrg}
           </a>

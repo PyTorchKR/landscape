@@ -13,44 +13,14 @@
  *     --module-id model-algorithm \
  *     --category-id llm \
  *     [--description "Custom description"] \
- *     [--region KR]
+ *     [--region KR] [--dry-run]
  */
 
 import { Octokit } from '@octokit/rest'
 import * as fs from 'fs'
 import * as path from 'path'
-import { parseHuggingFaceUrl, fetchHuggingFace } from './huggingface'
-
-interface Tool {
-  id: string
-  name: string
-  description: string
-  categoryId: string
-  moduleId: string
-  license: string
-  githubUrl?: string
-  huggingfaceUrl?: string
-  koreanSupport: boolean
-  region?: 'KR'
-  tags: string[]
-  meta: {
-    stars: number
-    forks?: number
-    likes?: number
-    downloads?: number
-    lastUpdated: string
-    lastCommit: string
-    fetchedAt: string
-  }
-}
-
-interface ToolsFile {
-  tools: Tool[]
-}
-
-interface CategoriesFile {
-  categories: Array<{ id: string; tools: string[]; [key: string]: unknown }>
-}
+import { parseHuggingFaceUrl, fetchHuggingFace, type HfRef } from './huggingface'
+import type { Category, Module, Tool } from '../src/types'
 
 interface Args {
   githubUrl: string
@@ -58,41 +28,51 @@ interface Args {
   categoryId: string
   description?: string
   region?: 'KR'
+  dryRun: boolean
 }
 
 function parseArgs(): Args {
   const args = process.argv.slice(2)
-  const get = (flag: string) => {
-    const idx = args.indexOf(flag)
-    return idx !== -1 ? args[idx + 1] : undefined
+  const values = new Map<string, string>()
+  let dryRun = false
+  for (let i = args[0] === '--' ? 1 : 0; i < args.length; i++) {
+    const flag = args[i]
+    if (flag === '--dry-run') dryRun = true
+    else {
+      if (!['--github-url', '--module-id', '--category-id', '--description', '--region'].includes(flag)
+        || i + 1 >= args.length || args[i + 1].startsWith('--')) {
+        throw new Error(`Invalid or incomplete argument: ${flag}`)
+      }
+      values.set(flag, args[++i])
+    }
   }
 
-  const githubUrl = get('--github-url')
-  const moduleId = get('--module-id')
-  const categoryId = get('--category-id')
+  const githubUrl = values.get('--github-url')
+  const moduleId = values.get('--module-id')
+  const categoryId = values.get('--category-id')
 
   if (!githubUrl || !moduleId || !categoryId) {
-    console.error('Usage: tsx scripts/add-tool.ts --github-url <url> --module-id <id> --category-id <id> [--description <text>] [--region KR]')
+    console.error('Usage: tsx scripts/add-tool.ts --github-url <url> --module-id <id> --category-id <id> [--description <text>] [--region KR] [--dry-run]')
     process.exit(1)
   }
 
-  const region = get('--region')
+  const region = values.get('--region')
   if (region && region !== 'KR') {
     console.error(`Unsupported region: ${region} (only KR)`)
     process.exit(1)
   }
 
-  return { githubUrl, moduleId, categoryId, description: get('--description'), region: region ? 'KR' : undefined }
+  return {
+    githubUrl: githubUrl.trim(), moduleId, categoryId, description: values.get('--description')?.trim() || undefined,
+    region: region ? 'KR' : undefined, dryRun,
+  }
 }
 
 function slugify(name: string): string {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 }
 
-async function buildHuggingFaceTool(url: string, args: Args): Promise<Tool | null> {
-  const ref = parseHuggingFaceUrl(url)
-  if (!ref) return null
-
+async function buildHuggingFaceTool(ref: HfRef, args: Args): Promise<Tool> {
   // Model and dataset cards have no short description field, so the issue must provide one.
   if (!args.description && ref.kind !== 'collections') {
     console.error('A description is required for HuggingFace models and datasets (fill in the Description field of the issue)')
@@ -126,7 +106,13 @@ async function buildHuggingFaceTool(url: string, args: Args): Promise<Tool | nul
   }
 }
 
-async function buildGitHubTool(url: string, args: Args): Promise<Tool> {
+function parseGitHubUrl(url: string) {
+  const match = url.match(/^https?:\/\/(?:www\.)?github\.com\/([\w.-]+)\/([\w.-]+)\/?(?:[?#]\S*)?$/i)
+  if (!match) throw new Error(`Invalid GitHub or HuggingFace URL: ${url}`)
+  return { owner: match[1], repo: match[2].replace(/\.git$/i, '') }
+}
+
+async function buildGitHubTool(owner: string, repoName: string, args: Args): Promise<Tool> {
   const token = process.env.GITHUB_TOKEN
   if (!token) {
     console.error('GITHUB_TOKEN environment variable is required')
@@ -134,16 +120,6 @@ async function buildGitHubTool(url: string, args: Args): Promise<Tool> {
   }
 
   const { moduleId, categoryId, description } = args
-
-  // Parse GitHub URL
-  const match = url.match(/github\.com\/([^/]+)\/([^/]+)/)
-  if (!match) {
-    console.error('Invalid GitHub or HuggingFace URL:', url)
-    process.exit(1)
-  }
-
-  const [, owner, repoSlug] = match
-  const repoName = repoSlug.replace(/\.git$/, '')
 
   const octokit = new Octokit({ auth: token })
 
@@ -154,7 +130,7 @@ async function buildGitHubTool(url: string, args: Args): Promise<Tool> {
   const now = new Date().toISOString()
 
   return {
-    id: slugify(`${owner}-${repoName}`),
+    id: slugify(repo.full_name ?? `${owner}-${repoName}`),
     name: repo.name,
     description: description ?? repo.description ?? '',
     categoryId,
@@ -178,49 +154,58 @@ async function main() {
   const args = parseArgs()
   const { moduleId, categoryId } = args
 
-  const newTool = (await buildHuggingFaceTool(args.githubUrl, args)) ?? (await buildGitHubTool(args.githubUrl, args))
+  const read = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'))
+  const modules: Module[] = read('data/modules/index.json').modules
+  const categoriesPath = 'data/categories/index.json'
+  const categoriesData: { categories: Category[] } = read(categoriesPath)
+  const category = categoriesData.categories.find(c => c.id === categoryId)
+  const mod = modules.find(m => m.id === moduleId)
+  if (!mod?.categories.includes(categoryId) || category?.moduleId !== moduleId) {
+    throw new Error(`Invalid module/category: ${moduleId}/${categoryId}`)
+  }
+
+  const toolsPath = (id: string) => path.join('data/tools', id, 'tools.json')
+  const toolsData: { tools: Tool[] } = read(toolsPath(moduleId))
+  const existing: Tool[] = modules.flatMap(m => m.id === moduleId ? toolsData.tools : read(toolsPath(m.id)).tools)
+  function rejectDuplicate(url: string, id?: string) {
+    const key = url.toLowerCase()
+    const duplicate = existing.find(t => {
+      const source = t.githubUrl ?? t.huggingfaceUrl
+      return t.id === id || source?.toLowerCase().split(/[?#]/)[0].replace(/\/$/, '') === key
+    })
+    if (duplicate) {
+      throw new Error(`Tool already exists: ${duplicate.name} (${duplicate.id}, ${duplicate.moduleId}/${duplicate.categoryId})`)
+    }
+  }
+
+  // Check the submitted URL first, then the canonical URL after redirects.
+  const hf = parseHuggingFaceUrl(args.githubUrl)
+  let newTool: Tool
+  if (hf) {
+    rejectDuplicate(hf.url)
+    newTool = await buildHuggingFaceTool(hf, args)
+  } else {
+    const { owner, repo } = parseGitHubUrl(args.githubUrl)
+    rejectDuplicate(`https://github.com/${owner}/${repo}`)
+    newTool = await buildGitHubTool(owner, repo, args)
+  }
   const toolId = newTool.id
-  const sourceUrl = newTool.githubUrl ?? newTool.huggingfaceUrl
-
-  // Check for duplicates in target tools.json
-  const toolsPath = path.join(process.cwd(), 'data/tools', moduleId, 'tools.json')
-  if (!fs.existsSync(toolsPath)) {
-    console.error(`tools.json not found for module: ${moduleId}`)
-    process.exit(1)
+  const sourceUrl = newTool.githubUrl ?? newTool.huggingfaceUrl!
+  rejectDuplicate(sourceUrl, toolId)
+  if (categoriesData.categories.some(c => c.tools.includes(toolId))) {
+    throw new Error(`Project ID already listed in the category index: ${toolId}`)
   }
 
-  const toolsData: ToolsFile = JSON.parse(fs.readFileSync(toolsPath, 'utf-8'))
-
-  const duplicate = toolsData.tools.find(
-    (t) => (t.githubUrl ?? t.huggingfaceUrl) === sourceUrl || t.id === toolId,
-  )
-  if (duplicate) {
-    console.error(`Tool already exists: ${duplicate.name} (${duplicate.id})`)
-    process.exit(1)
-  }
-
-  // Add tool to tools.json
-  toolsData.tools.push(newTool)
-  fs.writeFileSync(toolsPath, JSON.stringify(toolsData, null, 2) + '\n')
-  console.log(`✓ Added to data/tools/${moduleId}/tools.json`)
-
-  // Add tool id to categories/index.json
-  const categoriesPath = path.join(process.cwd(), 'data/categories/index.json')
-  const categoriesData: CategoriesFile = JSON.parse(fs.readFileSync(categoriesPath, 'utf-8'))
-
-  const category = categoriesData.categories.find((c) => c.id === categoryId)
-  if (!category) {
-    console.error(`Category not found: ${categoryId}`)
-    process.exit(1)
-  }
-
-  if (!category.tools.includes(toolId)) {
+  console.log(`${newTool.name} (${toolId}) → ${moduleId}/${categoryId} · ${sourceUrl}`)
+  if (args.dryRun) {
+    console.log('Dry run. No files changed.')
+  } else {
+    toolsData.tools.push(newTool)
     category.tools.push(toolId)
+    fs.writeFileSync(toolsPath(moduleId), JSON.stringify(toolsData, null, 2) + '\n')
     fs.writeFileSync(categoriesPath, JSON.stringify(categoriesData, null, 2) + '\n')
-    console.log(`✓ Added to data/categories/index.json (category: ${categoryId})`)
+    console.log(`Success! Added: ${newTool.name} (${toolId})`)
   }
-
-  console.log(`\nSuccess! Added: ${newTool.name} (${toolId})`)
   if (newTool.huggingfaceUrl) console.log(`  Likes: ${(newTool.meta.likes ?? 0).toLocaleString()}`)
   else console.log(`  Stars: ${newTool.meta.stars.toLocaleString()}`)
   console.log(`  License: ${newTool.license}`)

@@ -7,7 +7,7 @@ import {
 } from '../utils/treemapColors'
 import { formatRelativeTime, type Locale } from '../utils/relativeTime'
 import type { Translations } from '../i18n/translations'
-import type { Tool, Module, Category, Scope } from '../types'
+import type { Tool, ModuleWithCategories, Scope } from '../types'
 import { isKorean, popularity, primaryLink, type ToolLink } from '../utils/toolInfo'
 
 const KR_COLOR = '#FACC15'
@@ -28,7 +28,16 @@ function tooltipPosition(x: number, y: number, width: number, height: number) {
 
 // ── Custom treemap cell renderer ────────────────────────────────────────────
 
+// Recharts draws children on top of their parent. Reserve the same strip
+// in every child rectangle so that the category heading stays clickable.
+function headingHeight(width: number, height: number) {
+  return width >= 86 && height >= 60 ? 22 : 0
+}
+
 interface ContentProps {
+  root?: { width: number; height: number; y: number; name: string }
+  categoryId?: string
+  onCategorySelect: (id: string) => void
   x?: number
   y?: number
   width?: number
@@ -50,7 +59,7 @@ function TreemapContent(props: ContentProps) {
   const {
     x = 0, y = 0, width = 0, height = 0,
     depth, name, moduleId, lastUpdated, link, description, kr,
-    onHover, onLeave, onClick,
+    onHover, onLeave, onClick, root, categoryId, onCategorySelect,
   } = props
 
   if (width < 2 || height < 2) return null
@@ -59,71 +68,58 @@ function TreemapContent(props: ContentProps) {
   const brightness = getAgeBrightness(lastUpdated)
   const cellColor = darkenColor(baseColor, brightness)
 
-  if (depth === 1) {
+  if (depth === 2 && categoryId) {
+    const header = headingHeight(width, height)
     return (
       <g>
         <rect x={x} y={y} width={width} height={height}
-          fill={baseColor} stroke="#fff" strokeWidth={2} opacity={0.95} />
-        {width > 60 && height > 20 && (
-          <foreignObject x={x + 4} y={y + 2} width={width - 8} height={20}>
-            <div style={{
-              color: 'white', fontSize: 12, fontWeight: 'bold',
-              textShadow: '1px 1px 2px rgba(0,0,0,0.7)',
-              overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-            }}>
+          fill={darkenColor(baseColor, 0.48)} stroke="#fff" strokeWidth={1.5} />
+        {header > 0 && (
+          <foreignObject x={x} y={y} width={width} height={header}>
+            <button
+              title={name}
+              onClick={() => onCategorySelect(categoryId)}
+              className="block w-full h-full truncate text-left px-2 text-white text-[11px] font-semibold hover:underline hover:bg-white/15"
+            >
               {name}
-            </div>
+            </button>
           </foreignObject>
         )}
       </g>
     )
   }
 
-  if (depth === 2) {
-    return (
-      <g>
-        <rect x={x} y={y} width={width} height={height}
-          fill={baseColor} stroke="#fff" strokeWidth={1} opacity={0.8} />
-        {width > 50 && height > 16 && (
-          <foreignObject x={x + 2} y={y + 1} width={width - 4} height={14}>
-            <div style={{
-              color: 'white', fontSize: 10,
-              textShadow: '1px 1px 1px rgba(0,0,0,0.5)',
-              overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-            }}>
-              {name}
-            </div>
-          </foreignObject>
-        )}
-      </g>
-    )
-  }
-
-  if (depth === 3) {
-    const area = width * height
-    const fontSize = Math.min(18, Math.max(8, Math.floor(Math.sqrt(area) / 7)))
-    const showName = width > 20 && height > 10
-
+  if (depth === 3 && root) {
+    const header = headingHeight(root.width, root.height)
+    const scale = 1 - header / root.height
+    const top = root.y + header + (y - root.y) * scale
+    const cellHeight = height * scale
+    const area = width * cellHeight
+    const fontSize = Math.min(18, Math.max(9, Math.floor(Math.sqrt(area) / 7)))
+    const showName = width > 28 && cellHeight >= fontSize * 1.2 + 4
     return (
       <g
         style={{ cursor: link ? 'pointer' : 'default' }}
         onClick={() => link && onClick?.(link.url)}
         onMouseMove={(e) => {
-          onHover?.({ name: name ?? '', lastUpdated, link, description, kr }, e.clientX, e.clientY)
+          onHover?.({ name: name ?? '', categoryName: root.name, moduleId, lastUpdated, link, description, kr }, e.clientX, e.clientY)
         }}
         onMouseLeave={onLeave}
       >
-        <rect x={x} y={y} width={width} height={height}
+        <rect x={x} y={top} width={width} height={cellHeight}
           fill={cellColor} stroke="rgba(255,255,255,0.4)" strokeWidth={0.5} />
         {showName && (
-          <foreignObject x={x} y={y} width={width} height={height}>
+          <foreignObject x={x} y={top} width={width} height={cellHeight}>
             <div style={{
               color: 'white', display: 'flex', alignItems: 'center',
               justifyContent: 'center', width: '100%', height: '100%',
               textAlign: 'center', textShadow: '1px 1px 2px rgba(0,0,0,0.8)',
               overflow: 'hidden', padding: '2px', boxSizing: 'border-box',
             } as React.CSSProperties}>
-              <span style={{ fontSize, fontWeight: 500, wordBreak: 'break-word', lineHeight: 1.1 }}>
+              <span className="line-clamp-2" style={{
+                fontSize, fontWeight: 500, wordBreak: 'break-word', lineHeight: 1.1,
+                WebkitLineClamp: cellHeight < fontSize * 2.2 + 4 ? 1 : 2,
+              }}>
                 {name}
               </span>
             </div>
@@ -140,6 +136,8 @@ function TreemapContent(props: ContentProps) {
 
 interface TooltipInfo {
   name: string
+  categoryName: string
+  moduleId?: string
   lastUpdated?: string
   link?: ToolLink
   description?: string
@@ -154,11 +152,8 @@ interface TooltipState extends TooltipInfo {
 // ── Component ────────────────────────────────────────────────────────────────
 
 interface Props {
-  modules: Module[]
-  categories: Category[]
-  tools: Tool[]
-  searchQuery: string
-  selectedModules: Set<string>
+  groups: ModuleWithCategories[]
+  onCategorySelect: (id: string) => void
   scope: Scope
   locale: Locale
   t: Translations
@@ -169,7 +164,7 @@ interface Props {
 const cellSize = (tool: Tool, scope: Scope): number =>
   scope === 'kr' ? 1 + Math.log10(1 + popularity(tool)) : Math.max(popularity(tool), 100)
 
-export default function TreemapView({ modules, categories, tools, searchQuery, selectedModules, scope, locale, t }: Props) {
+export default function TreemapView({ groups, onCategorySelect, scope, locale, t }: Props) {
   const [tooltip, setTooltip] = useState<TooltipState | null>(null)
   const tooltipRef = useRef<HTMLDivElement>(null)
 
@@ -182,80 +177,31 @@ export default function TreemapView({ modules, categories, tools, searchQuery, s
     el.style.top = `${top}px`
   }, [tooltip])
 
-  const filteredModules = useMemo(
-    () => modules.filter(m => selectedModules.has(m.id)),
-    [modules, selectedModules],
-  )
-
-  const treemapData = useMemo(() => {
-    const q = searchQuery.toLowerCase()
-
-    return filteredModules
-      .slice()
-      .sort((a, b) => a.order - b.order)
-      .map(module => {
-        const moduleCategories = categories
-          .filter(c => c.moduleId === module.id)
-          .sort((a, b) => a.order - b.order)
-
-        const categoryChildren = moduleCategories
-          .map(category => {
-            const categoryTools: Tool[] = tools
-              .filter(t => t.categoryId === category.id)
-              .filter(t =>
-                !q ||
-                t.name.toLowerCase().includes(q) ||
-                t.description.toLowerCase().includes(q) ||
-                t.tags.some(tag => tag.toLowerCase().includes(q)),
-              )
-
-            if (categoryTools.length === 0) return null
-
-            return {
-              name: category.name,
-              moduleId: module.id,
-              children: categoryTools.map(tool => ({
-                name: tool.name,
-                size: cellSize(tool, scope),
-                moduleId: module.id,
-                toolId: tool.id,
-                lastUpdated: tool.meta?.lastCommit ?? tool.meta?.lastUpdated,
-                link: primaryLink(tool),
-                description: tool.description,
-                kr: isKorean(tool),
-              })),
-            }
-          })
-          .filter((c): c is NonNullable<typeof c> => c !== null)
-
-        if (categoryChildren.length === 0) return null
-
-        return {
-          name: t.moduleName(module.id),
-          moduleId: module.id,
-          children: categoryChildren,
-        }
-      })
-      .filter((m): m is NonNullable<typeof m> => m !== null)
-  }, [filteredModules, categories, tools, searchQuery, scope])
-
-  if (treemapData.length === 0) {
-    return (
-      <div className="flex items-center justify-center h-96 text-gray-400 dark:text-gray-500">
-        <div className="text-center">
-          <p className="text-lg font-medium">{t.noResults}</p>
-          <p className="text-sm mt-1">{t.noResultsHint}</p>
-        </div>
-      </div>
-    )
-  }
+  const treemapData = useMemo(() => groups.map(module => ({
+    name: t.moduleName(module.id),
+    moduleId: module.id,
+    children: module.categoryItems.map(category => ({
+      name: t.categoryName(category.id, category.name),
+      moduleId: module.id,
+      categoryId: category.id,
+      children: category.toolItems.map(tool => ({
+        name: tool.name,
+        size: cellSize(tool, scope),
+        moduleId: module.id,
+        toolId: tool.id,
+        lastUpdated: tool.meta?.lastCommit ?? tool.meta?.lastUpdated,
+        link: primaryLink(tool),
+        description: tool.description,
+        kr: isKorean(tool),
+      })),
+    })),
+  })), [groups, scope, t])
 
   return (
-    <div className="rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700 shadow-sm bg-white dark:bg-gray-800">
+    <div className="relative flex-1 min-h-[400px] rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700 shadow-sm bg-gray-800">
       {/* Treemap */}
       <div
-        className="w-full"
-        style={{ height: 'calc(100vh - 150px)', minHeight: 400, background: '#1a1a2e' }}
+        className="absolute inset-0"
         onMouseLeave={() => setTooltip(null)}
       >
         <ResponsiveContainer width="100%" height="100%">
@@ -266,6 +212,7 @@ export default function TreemapView({ modules, categories, tools, searchQuery, s
             stroke="#fff"
             content={
               <TreemapContent
+                onCategorySelect={onCategorySelect}
                 onHover={(info, x, y) => setTooltip({ ...info, x, y })}
                 onLeave={() => setTooltip(null)}
                 onClick={(url) => window.open(url, '_blank', 'noopener,noreferrer')}
@@ -287,6 +234,9 @@ export default function TreemapView({ modules, categories, tools, searchQuery, s
               <span className="px-1 rounded-sm text-[10px] font-bold" style={{ background: KR_COLOR, color: '#111827' }}>KR</span>
             )}
             {tooltip.name}
+          </p>
+          <p className="text-xs font-medium text-gray-600 dark:text-gray-300 mt-1">
+            {tooltip.moduleId && t.moduleName(tooltip.moduleId)} › {tooltip.categoryName}
           </p>
           {tooltip.description && (
             <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 line-clamp-2">{tooltip.description}</p>

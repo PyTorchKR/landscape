@@ -20,10 +20,21 @@ The structure of the landscape comes from [AI Techmap](https://www.youtube.com/w
 - **Commit time based color**: The color of a project shows how recently it had a commit.
 - **Multi-language**: Supports Korean and English.
 
+## Browse categories
+
+Open Categories to see all 48 categories under their seven modules.
+Counts reflect the search and the Korean projects view. Each listing counts once, even when two listings share a repository.
+
+- Select a category in the directory or select its heading in either view. To restore the module selection, select ×.
+- Search by name, repository URL, description, tag, or category name in English or Korean. If a treemap cell is too small to read, switch to Grid.
+- To share the Korean language model category, append `?scope=kr&category=llm` to the site URL. The URL omits the search and module selection.
+
 ## Request a project
 
 To add an AI open source project, open an [add-project issue](https://github.com/PyTorchKR/landscape/issues/new?template=add-project.yml).
-Select the repository URL, the module, and the category. A maintainer reviews the request and adds the project with the commands below.
+First, search for the repository URL to avoid duplicate requests.
+Enter the repository URL and select one category that describes the main purpose of the project.
+Each option shows its parent module. The workflow gets the module from the selected category.
 
 ## Maintainer commands
 
@@ -32,7 +43,7 @@ A command must be at the **start of the first line of the comment**. The workflo
 
 | Command | Action |
 |---|---|
-| `/approve` | Adds the project with the repository URL, module, and category from the issue body |
+| `/approve` | Uses the issue URL and category. If an older form specifies a module, it must match the category |
 | `/approve <moduleId> <categoryId>` | Reads the repository URL from the issue body, and uses the module and category from the command |
 | `/approve <owner/repo> <moduleId> <categoryId>` | Uses the repository, module, and category from the command (any issue body format works) |
 
@@ -58,6 +69,16 @@ If the command fails, the workflow adds a link to the workflow log on the issue.
 - The repository is private or does not exist.
 
 You can find the module IDs and category IDs in [`data/modules/index.json`](data/modules/index.json) and [`data/categories/index.json`](data/categories/index.json).
+
+### Review a project before approval
+
+1. Run `pnpm check-data` to compare project IDs, categories, translations, and submission options. This command reads local data only.
+2. Review shared URLs, fetch errors, and archived or disabled repositories. The command keeps all entries.
+3. To preview an addition, append `--dry-run` to the `pnpm add-tool` command below. The preview fetches metadata for new URLs and leaves both files unchanged.
+
+Each project ID belongs to one primary category. Its `moduleId` must match its directory.
+The module must contain its `categoryId`. The category must list the project ID exactly once in `tools`.
+The approval workflow tests these relationships before it commits the new entry.
 
 ### Rebuild the site
 
@@ -94,10 +115,12 @@ pnpm dev
 | Command | Description |
 |---|---|
 | `pnpm dev` | Starts the local development server |
+| `pnpm check-data` | Tests the catalog and lists entries for review |
+| `pnpm test` | Runs catalog, submission, and refresh tests |
 | `pnpm build` | Checks types, then builds for production into `dist/` |
 | `pnpm preview` | Previews the build output |
 | `GITHUB_TOKEN=... pnpm update-stars` | Updates Stars, Forks, and last commit data for all projects (Likes and Downloads for HuggingFace entries) |
-| `GITHUB_TOKEN=... pnpm add-tool -- --github-url <url> --module-id <id> --category-id <id> [--description <text>] [--region KR]` | Adds one project locally (`/approve` uses this internally). `<url>` is a GitHub or HuggingFace URL |
+| `GITHUB_TOKEN=... pnpm add-tool -- --github-url <url> --module-id <id> --category-id <id> [--description <text>] [--region KR] [--dry-run]` | Adds one project locally (`/approve` uses this internally). `<url>` is a GitHub or HuggingFace URL |
 
 ### Data structure
 

@@ -73,15 +73,17 @@ function TreemapContent(props: ContentProps) {
     return (
       <g>
         <rect x={x} y={y} width={width} height={height}
-          fill={darkenColor(baseColor, 0.48)} stroke="#fff" strokeWidth={1.5} />
+          fill={darkenColor(baseColor, 0.3)} stroke="#fff" strokeWidth={1.5} />
         {header > 0 && (
           <foreignObject x={x} y={y} width={width} height={header}>
             <button
               title={name}
               onClick={() => onCategorySelect(categoryId)}
-              className="block w-full h-full truncate text-left px-2 text-white text-[11px] font-semibold hover:underline hover:bg-white/15"
+              className="flex w-full h-full items-center gap-px px-1 text-white text-[11px] font-bold hover:underline hover:bg-white/15"
             >
-              {name}
+              <span aria-hidden="true">[</span>
+              <span className="truncate">{name}</span>
+              <span aria-hidden="true">]</span>
             </button>
           </foreignObject>
         )}

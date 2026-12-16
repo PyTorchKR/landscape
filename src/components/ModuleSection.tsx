@@ -63,7 +63,9 @@ export default function ModuleSection({ module, onCategorySelect, t, resolvedThe
               className="w-full text-left text-sm font-semibold text-gray-700 dark:text-gray-200 mb-1.5 pb-1 border-b hover:underline"
               style={{ borderColor: colors.border }}
             >
+              <span aria-hidden="true">[</span>
               {t.categoryName(category.id, category.name)}
+              <span aria-hidden="true">]</span>
               <span className="font-normal ml-1">({category.toolItems.length})</span>
             </button>
             <div className="grid gap-1.5" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 172px), 1fr))' }}>

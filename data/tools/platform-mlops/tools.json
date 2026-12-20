@@ -6074,6 +6074,27 @@
         "createdAt": "2023-06-23T02:34:29Z",
         "lastFetchAttempt": "2026-12-20T07:17:48.107Z"
       }
+    },
+    {
+      "id": "hkuds-rag-anything",
+      "name": "RAG-Anything",
+      "description": "올인원 RAG 프레임워크. 텍스트·이미지·표·수식 등 멀티모달 문서를 단일 파이프라인에서 파싱·인덱싱·검색하여 LLM에 주입하는 통합 RAG 시스템 (LightRAG 기반).",
+      "categoryId": "rag-graphrag",
+      "moduleId": "platform-mlops",
+      "license": "MIT",
+      "githubUrl": "https://github.com/HKUDS/RAG-Anything",
+      "koreanSupport": false,
+      "tags": [
+        "multi-modal-rag",
+        "retrieval-augmented-generation"
+      ],
+      "meta": {
+        "stars": 25736,
+        "forks": 3014,
+        "lastUpdated": "2026-12-20T04:08:43Z",
+        "lastCommit": "2026-12-18T10:26:12Z",
+        "fetchedAt": "2026-12-20T07:26:55.338Z"
+      }
     }
   ]
 }

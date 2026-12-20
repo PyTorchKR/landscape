@@ -4545,6 +4545,40 @@
         "createdAt": "2020-10-03T22:47:24Z",
         "lastFetchAttempt": "2026-12-20T04:02:25.706Z"
       }
+    },
+    {
+      "id": "openvinotoolkit-open-model-zoo",
+      "name": "open_model_zoo",
+      "description": "OpenVINO 추론 엔진에 최적화된 고품질·고속 사전학습 딥러닝 모델 모음(Open Model Zoo)과 데모. 객체 검출·분류·세그멘테이션 등 주로 컴퓨터비전 모델과 다운로드·변환 도구를 제공합니다.",
+      "categoryId": "vision-model",
+      "moduleId": "model-algorithm",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/openvinotoolkit/open_model_zoo",
+      "koreanSupport": false,
+      "tags": [
+        "caffemodel",
+        "cnn-model",
+        "deep-learning-models",
+        "demo",
+        "inference",
+        "model",
+        "model-zoo",
+        "models",
+        "onnx-models",
+        "openvino",
+        "openvino-model-zoo",
+        "openvino-models",
+        "openvino-toolkit",
+        "pytorch-models",
+        "tensorflow-models"
+      ],
+      "meta": {
+        "stars": 4451,
+        "forks": 1415,
+        "lastUpdated": "2026-12-19T08:07:29Z",
+        "lastCommit": "2026-12-16T12:47:19Z",
+        "fetchedAt": "2026-12-20T04:28:10.025Z"
+      }
     }
   ]
 }

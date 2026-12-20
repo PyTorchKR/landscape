@@ -6174,6 +6174,35 @@
         "createdAt": "2025-05-09T05:42:15Z",
         "lastFetchAttempt": "2026-12-20T09:26:29.648Z"
       }
+    },
+    {
+      "id": "mlrun-mlrun",
+      "name": "mlrun",
+      "description": "ML 애플리케이션 라이프사이클 전반을 관리하는 오픈소스 MLOps 플랫폼(MLRun). 데이터 준비·ML 파이프라인·실시간 서빙을 자동화하고, 개발/CI-CD 환경에 통합되어 프로덕션 모델 배포를 오케스트레이션합니다.",
+      "categoryId": "model-serving",
+      "moduleId": "platform-mlops",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/mlrun/mlrun",
+      "koreanSupport": false,
+      "tags": [
+        "data-engineering",
+        "data-science",
+        "experiment-tracking",
+        "kubernetes",
+        "machine-learning",
+        "mlops",
+        "mlops-workflow",
+        "model-serving",
+        "python",
+        "workflow"
+      ],
+      "meta": {
+        "stars": 1711,
+        "forks": 317,
+        "lastUpdated": "2026-12-17T15:20:02Z",
+        "lastCommit": "2026-12-20T09:00:20Z",
+        "fetchedAt": "2026-12-20T09:36:52.337Z"
+      }
     }
   ]
 }

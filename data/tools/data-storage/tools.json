@@ -2429,6 +2429,27 @@
         "createdAt": "2023-10-30T20:14:08Z",
         "lastFetchAttempt": "2026-12-20T06:50:52.759Z"
       }
+    },
+    {
+      "id": "asg017-sqlite-vec",
+      "name": "sqlite-vec",
+      "description": "어디서나 동작하는 벡터 검색용 SQLite 확장. 의존성 없이 단일 C 파일로 빌드되어 임베딩 벡터를 SQLite 테이블에 저장·검색할 수 있으며, 엣지·모바일·서버리스 환경에서 경량 벡터 DB로 활용된다.",
+      "categoryId": "vector-db",
+      "moduleId": "data-storage",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/asg017/sqlite-vec",
+      "koreanSupport": false,
+      "tags": [
+        "sqlite",
+        "sqlite-extension"
+      ],
+      "meta": {
+        "stars": 8313,
+        "forks": 377,
+        "lastUpdated": "2026-12-20T04:31:16Z",
+        "lastCommit": "2026-05-18T06:50:45Z",
+        "fetchedAt": "2026-12-20T07:01:43.769Z"
+      }
     }
   ]
 }

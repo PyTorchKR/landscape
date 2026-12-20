@@ -618,7 +618,8 @@
         "dmlc-xgboost",
         "sciml-modelingtoolkit-jl",
         "facebookresearch-fairseq2",
-        "ggml-org-ggml"
+        "ggml-org-ggml",
+        "pyro-ppl-numpyro"
       ]
     },
     {

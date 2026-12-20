@@ -3729,6 +3729,33 @@
         "createdAt": "2025-01-22T12:58:34Z",
         "lastFetchAttempt": "2026-12-20T07:07:10.447Z"
       }
+    },
+    {
+      "id": "pyro-ppl-numpyro",
+      "name": "numpyro",
+      "description": "JAX의 자동미분과 JIT 컴파일을 활용한 확률적 프로그래밍 라이브러리로, MCMC·HMC 등 베이지안 추론 알고리즘을 GPU/TPU에서 빠르게 실행할 수 있는 프레임워크를 제공합니다.",
+      "categoryId": "deep-learning-framework",
+      "moduleId": "training-inference",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/pyro-ppl/numpyro",
+      "koreanSupport": false,
+      "tags": [
+        "bayesian-inference",
+        "hmc",
+        "inference-algorithms",
+        "jax",
+        "mcmc",
+        "numpy",
+        "probabilistic-programming",
+        "pyro"
+      ],
+      "meta": {
+        "stars": 2800,
+        "forks": 362,
+        "lastUpdated": "2026-12-20T02:38:13Z",
+        "lastCommit": "2026-12-19T17:46:21Z",
+        "fetchedAt": "2026-12-20T07:14:07.599Z"
+      }
     }
   ]
 }

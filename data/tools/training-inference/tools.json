@@ -3703,6 +3703,24 @@
         "createdAt": "2024-08-05T09:07:38Z",
         "lastFetchAttempt": "2026-12-20T06:15:16.396Z"
       }
+    },
+    {
+      "id": "primeintellect-ai-verifiers",
+      "name": "verifiers",
+      "description": "LLM 강화학습 환경과 평가를 구성하기 위한 Prime Intellect의 라이브러리입니다.",
+      "categoryId": "reinforcement-learning",
+      "moduleId": "training-inference",
+      "license": "MIT",
+      "githubUrl": "https://github.com/PrimeIntellect-ai/verifiers",
+      "koreanSupport": false,
+      "tags": [],
+      "meta": {
+        "stars": 4887,
+        "forks": 766,
+        "lastUpdated": "2026-12-20T01:35:31Z",
+        "lastCommit": "2026-12-20T01:18:13Z",
+        "fetchedAt": "2026-12-20T06:38:48.889Z"
+      }
     }
   ]
 }

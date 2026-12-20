@@ -5971,6 +5971,30 @@
         "createdAt": "2024-10-04T04:06:01Z",
         "lastFetchAttempt": "2026-12-20T01:49:28.444Z"
       }
+    },
+    {
+      "id": "boundaryml-baml",
+      "name": "baml",
+      "description": "LLM 함수를 타입이 있는 스키마로 정의하고 구조화된 출력을 안정적으로 얻기 위한 에이전트용 프로그래밍 언어입니다.",
+      "categoryId": "prompt-management",
+      "moduleId": "platform-mlops",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/BoundaryML/baml",
+      "koreanSupport": false,
+      "tags": [
+        "boundaryml",
+        "guardrails",
+        "llm",
+        "programming-language",
+        "structured-data"
+      ],
+      "meta": {
+        "stars": 9705,
+        "forks": 534,
+        "lastUpdated": "2026-12-19T23:59:12Z",
+        "lastCommit": "2026-12-20T01:48:31Z",
+        "fetchedAt": "2026-12-20T01:56:21.527Z"
+      }
     }
   ]
 }

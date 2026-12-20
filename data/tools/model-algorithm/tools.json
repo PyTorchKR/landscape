@@ -4587,6 +4587,30 @@
         "createdAt": "2018-10-15T10:55:02Z",
         "lastFetchAttempt": "2026-12-20T04:56:12.077Z"
       }
+    },
+    {
+      "id": "opencv-opencv",
+      "name": "opencv",
+      "description": "오픈소스 컴퓨터 비전·머신러닝 라이브러리 OpenCV. 이미지/영상 처리, 특징 추출, 객체 검출, 카메라 보정, 딥러닝 추론(DNN 모듈) 등 2,500여 개의 비전 알고리즘을 제공하며, C++/Python/Java 등 다양한 언어 바인딩으로 산업·연구 전반의 비전 애플리케이션에 폭넓게 사용됩니다.",
+      "categoryId": "vision-model",
+      "moduleId": "model-algorithm",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/opencv/opencv",
+      "koreanSupport": false,
+      "tags": [
+        "c-plus-plus",
+        "computer-vision",
+        "deep-learning",
+        "image-processing",
+        "opencv"
+      ],
+      "meta": {
+        "stars": 92110,
+        "forks": 57179,
+        "lastUpdated": "2026-12-20T04:53:22Z",
+        "lastCommit": "2026-12-20T04:23:17Z",
+        "fetchedAt": "2026-12-20T05:20:21.788Z"
+      }
     }
   ]
 }

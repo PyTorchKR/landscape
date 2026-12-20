@@ -6139,6 +6139,33 @@
         "createdAt": "2023-03-10T18:44:40Z",
         "lastFetchAttempt": "2026-12-20T09:01:41.784Z"
       }
+    },
+    {
+      "id": "a2aproject-a2a-python",
+      "name": "a2a-python",
+      "description": "Agent2Agent(A2A) 프로토콜의 공식 Python SDK로, 에이전트를 A2A 서버로 노출하거나 다른 A2A 에이전트를 호출할 수 있게 합니다.",
+      "categoryId": "interoperability",
+      "moduleId": "platform-mlops",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/a2aproject/a2a-python",
+      "koreanSupport": false,
+      "tags": [
+        "a2a",
+        "a2a-client",
+        "a2a-mcp",
+        "a2a-protocol",
+        "a2a-server",
+        "agent2agent",
+        "agents",
+        "generative-ai"
+      ],
+      "meta": {
+        "stars": 2294,
+        "forks": 600,
+        "lastUpdated": "2026-12-19T17:34:49Z",
+        "lastCommit": "2026-12-18T09:58:27Z",
+        "fetchedAt": "2026-12-20T09:08:15.920Z"
+      }
     }
   ]
 }

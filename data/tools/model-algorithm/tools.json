@@ -4513,6 +4513,30 @@
         "createdAt": "2019-05-15T17:17:29Z",
         "lastFetchAttempt": "2026-12-20T03:38:58.695Z"
       }
+    },
+    {
+      "id": "lucidrains-vit-pytorch",
+      "name": "vit-pytorch",
+      "description": "Vision Transformer(ViT) 및 다양한 파생 비전 트랜스포머 아키텍처를 PyTorch로 구현한 라이브러리로, 이미지 분류 등 비전 작업에 손쉽게 적용할 수 있는 모델 구현체를 제공합니다.",
+      "categoryId": "vision-model",
+      "moduleId": "model-algorithm",
+      "license": "MIT",
+      "githubUrl": "https://github.com/lucidrains/vit-pytorch",
+      "koreanSupport": false,
+      "tags": [
+        "artificial-intelligence",
+        "attention-mechanism",
+        "computer-vision",
+        "image-classification",
+        "transformers"
+      ],
+      "meta": {
+        "stars": 25600,
+        "forks": 3486,
+        "lastUpdated": "2026-12-19T14:37:55Z",
+        "lastCommit": "2026-12-19T23:51:31Z",
+        "fetchedAt": "2026-12-20T03:59:55.131Z"
+      }
     }
   ]
 }

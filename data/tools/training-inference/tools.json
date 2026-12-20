@@ -3677,6 +3677,24 @@
         "createdAt": "2024-01-26T15:50:41Z",
         "lastFetchAttempt": "2026-12-20T05:39:33.959Z"
       }
+    },
+    {
+      "id": "microsoft-bitnet",
+      "name": "BitNet",
+      "description": "1비트(삼진) 양자화 LLM을 위한 Microsoft의 공식 추론 프레임워크 BitNet으로, 극단적 경량화 모델을 CPU에서 빠르고 효율적으로 실행하는 최적화 커널을 제공합니다.",
+      "categoryId": "inference-optimization",
+      "moduleId": "training-inference",
+      "license": "MIT",
+      "githubUrl": "https://github.com/microsoft/BitNet",
+      "koreanSupport": false,
+      "tags": [],
+      "meta": {
+        "stars": 42909,
+        "forks": 4070,
+        "lastUpdated": "2026-12-20T04:48:14Z",
+        "lastCommit": "2026-07-27T05:52:06Z",
+        "fetchedAt": "2026-12-20T06:10:22.461Z"
+      }
     }
   ]
 }

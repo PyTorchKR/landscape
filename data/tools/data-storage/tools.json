@@ -2458,6 +2458,29 @@
         "createdAt": "2024-04-20T20:43:01Z",
         "lastFetchAttempt": "2026-12-20T07:42:05.765Z"
       }
+    },
+    {
+      "id": "awslabs-deequ",
+      "name": "deequ",
+      "description": "Apache Spark 위에 구축된 데이터 품질 검증 라이브러리로, 대규모 데이터셋에 대한 '데이터 단위 테스트'를 정의하여 완전성·일관성·통계적 제약 등 품질 지표를 자동 측정·검증합니다.",
+      "categoryId": "data-quality",
+      "moduleId": "data-storage",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/awslabs/deequ",
+      "koreanSupport": false,
+      "tags": [
+        "dataquality",
+        "scala",
+        "spark",
+        "unit-testing"
+      ],
+      "meta": {
+        "stars": 3668,
+        "forks": 580,
+        "lastUpdated": "2026-12-10T03:23:54Z",
+        "lastCommit": "2026-12-18T21:26:56Z",
+        "fetchedAt": "2026-12-20T08:57:44.023Z"
+      }
     }
   ]
 }

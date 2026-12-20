@@ -105,7 +105,8 @@
         "ydata-profiling",
         "pandera",
         "voxel51-fiftyone",
-        "skrub-data-skrub"
+        "skrub-data-skrub",
+        "awslabs-deequ"
       ]
     },
     {

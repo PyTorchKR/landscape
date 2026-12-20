@@ -2350,6 +2350,34 @@
         "createdAt": "2019-05-13T02:37:31Z",
         "lastFetchAttempt": "2026-12-20T03:14:55.908Z"
       }
+    },
+    {
+      "id": "nvidia-merlin-nvtabular",
+      "name": "NVTabular",
+      "description": "테라바이트급 테이블 데이터를 빠르게 처리하기 위한 GPU 가속 피처 엔지니어링·전처리 라이브러리(NVTabular). NVIDIA Merlin 생태계의 일부로, 딥러닝 기반 추천 시스템 학습용 대규모 데이터셋의 변환·인코딩·정규화를 GPU에서 수행합니다.",
+      "categoryId": "etl-workflow",
+      "moduleId": "data-storage",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/NVIDIA-Merlin/NVTabular",
+      "koreanSupport": false,
+      "tags": [
+        "deep-learning",
+        "feature-engineering",
+        "feature-selection",
+        "gpu",
+        "machine-learning",
+        "nvidia",
+        "preprocessing",
+        "recommendation-system",
+        "recommender-system"
+      ],
+      "meta": {
+        "stars": 1153,
+        "forks": 153,
+        "lastUpdated": "2026-12-15T14:56:07Z",
+        "lastCommit": "2026-05-22T14:11:39Z",
+        "fetchedAt": "2026-12-20T03:25:21.835Z"
+      }
     }
   ]
 }

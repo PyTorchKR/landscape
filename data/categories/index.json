@@ -199,7 +199,8 @@
         "tensorflow-tfx",
         "nvidia-dali",
         "docling-project-docling",
-        "kestra-io-kestra"
+        "kestra-io-kestra",
+        "nvidia-merlin-nvtabular"
       ]
     },
     {

@@ -3581,6 +3581,33 @@
         "createdAt": "2022-05-19T21:22:06Z",
         "lastFetchAttempt": "2026-12-20T02:15:09.678Z"
       }
+    },
+    {
+      "id": "human-agent-society-reef",
+      "name": "reef",
+      "description": "에이전트를 서비스하는 동안 추론, 피드백, 학습, 버전 배포를 연결해 모델 가중치(Slime, SGLang)나 프롬프트, 스킬 같은 하네스를 계속 개선하는 지속 학습 인프라입니다.",
+      "categoryId": "reinforcement-learning",
+      "moduleId": "training-inference",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/Human-Agent-Society/reef",
+      "koreanSupport": false,
+      "tags": [
+        "agent-infrastructure",
+        "ai-agents",
+        "continual-learning",
+        "inference",
+        "llm",
+        "llm-training",
+        "reinforcement-learning",
+        "self-improving-agents"
+      ],
+      "meta": {
+        "stars": 7614,
+        "forks": 752,
+        "lastUpdated": "2026-12-20T01:20:15Z",
+        "lastCommit": "2026-12-19T21:20:43Z",
+        "fetchedAt": "2026-12-20T02:25:33.962Z"
+      }
     }
   ]
 }

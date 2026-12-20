@@ -6037,6 +6037,35 @@
         "createdAt": "2023-04-13T18:11:59Z",
         "lastFetchAttempt": "2026-12-20T06:42:26.300Z"
       }
+    },
+    {
+      "id": "dphnai-sonar",
+      "name": "sonar",
+      "description": "대규모 LLM 서빙을 위한 고성능 추론 엔진 Aphrodite Engine으로, 연속 배칭·LoRA·추측 디코딩 등 다양한 최적화와 OpenAI 호환 API를 지원하며 여러 가속기(CUDA·ROCm·TPU 등)에서 동작합니다.",
+      "categoryId": "model-serving",
+      "moduleId": "platform-mlops",
+      "license": "AGPL-3.0",
+      "githubUrl": "https://github.com/dphnAI/sonar",
+      "koreanSupport": false,
+      "tags": [
+        "api-rest",
+        "cuda",
+        "inference-engine",
+        "inferentia",
+        "intel",
+        "lora",
+        "machine-learning",
+        "rocm",
+        "speculative-decoding",
+        "tpu"
+      ],
+      "meta": {
+        "stars": 1921,
+        "forks": 213,
+        "lastUpdated": "2026-12-18T07:49:55Z",
+        "lastCommit": "2026-12-04T07:58:24Z",
+        "fetchedAt": "2026-12-20T06:49:19.900Z"
+      }
     }
   ]
 }

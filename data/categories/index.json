@@ -835,7 +835,8 @@
         "huggingface-anylanguagemodel",
         "ubiquitouslearning-mllm",
         "k2-fsa-sherpa-onnx",
-        "google-gemma-cpp"
+        "google-gemma-cpp",
+        "mlc-ai-web-llm"
       ]
     },
     {

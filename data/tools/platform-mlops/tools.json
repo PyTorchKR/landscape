@@ -6003,6 +6003,32 @@
         "createdAt": "2023-10-06T18:57:41Z",
         "lastFetchAttempt": "2026-12-20T04:32:03.368Z"
       }
+    },
+    {
+      "id": "mlc-ai-web-llm",
+      "name": "web-llm",
+      "description": "WebGPU를 활용해 브라우저 안에서 직접 LLM을 실행하는 고성능 인-브라우저 추론 엔진으로, 서버 없이 클라이언트에서 OpenAI 호환 API로 LLM을 구동할 수 있게 합니다.",
+      "categoryId": "on-device-runtime",
+      "moduleId": "platform-mlops",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/mlc-ai/web-llm",
+      "koreanSupport": false,
+      "tags": [
+        "chatgpt",
+        "deep-learning",
+        "language-model",
+        "llm",
+        "tvm",
+        "webgpu",
+        "webml"
+      ],
+      "meta": {
+        "stars": 19496,
+        "forks": 1435,
+        "lastUpdated": "2026-12-20T02:06:14Z",
+        "lastCommit": "2026-12-12T07:36:43Z",
+        "fetchedAt": "2026-12-20T04:43:00.895Z"
+      }
     }
   ]
 }

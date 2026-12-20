@@ -16,7 +16,13 @@
         "furiosa-ai-kubectl-view-rngd",
         "mobilint-mobilint-device-plugin",
         "furiosa-ai-furiosa-device-plugin",
-        "ai-openshell-openshell"
+        "ai-openshell-openshell",
+        "anthropics-sandbox-runtime",
+        "boxlite-ai-boxlite",
+        "kvcache-ai-agentenv",
+        "smol-machines-smolvm",
+        "tencentcloud-cubesandbox",
+        "tensorlakeai-tensorlake"
       ]
     },
     {
@@ -33,7 +39,8 @@
         "horovod",
         "volcano",
         "terraform",
-        "backend-ai"
+        "backend-ai",
+        "deepseek-ai-3fs"
       ]
     },
     {
@@ -55,7 +62,8 @@
         "furiosa-ai-furiosa-opt",
         "rbln-sw-optimum-rbln",
         "mobilint-vllm-mblt",
-        "google-pytorch-torch-tpu"
+        "google-pytorch-torch-tpu",
+        "modular-modular"
       ]
     },
     {
@@ -91,7 +99,10 @@
         "infiniflow-infinity",
         "redisearch-redisearch",
         "vearch-vearch",
-        "asg017-sqlite-vec"
+        "asg017-sqlite-vec",
+        "myscale-myscaledb",
+        "oceanbase-seekdb",
+        "ryancodrai-turbovec"
       ]
     },
     {
@@ -133,7 +144,9 @@
       "order": 4,
       "tools": [
         "faker",
-        "sdv"
+        "sdv",
+        "nvidia-nemo-datadesigner",
+        "princeton-vl-infinigen"
       ]
     },
     {
@@ -149,7 +162,11 @@
         "hf-dataset-eliceai-korean-fineweb-edu-demo",
         "hf-dataset-eliceai-korean-webtext-edu",
         "hf-dataset-aiworkx-kosgd",
-        "zarr-developers-zarr-python"
+        "zarr-developers-zarr-python",
+        "anomalyco-models-dev",
+        "apple-aiml-research-pico-banana-400k",
+        "marcelroed-gigatoken",
+        "mlfoundations-dclm"
       ]
     },
     {
@@ -204,7 +221,28 @@
         "docling-project-docling",
         "kestra-io-kestra",
         "nvidia-merlin-nvtabular",
-        "datalab-to-marker"
+        "datalab-to-marker",
+        "any4ai-anycrawl",
+        "builderio-gpt-crawler",
+        "chrisryugj-kordoc",
+        "cocoindex-io-cocoindex",
+        "filimoa-open-parse",
+        "firecrawl-anydoc",
+        "google-langextract",
+        "lotus-data-lotus",
+        "lumina-ai-inc-chunkr",
+        "mishushakov-llm-scraper",
+        "nvidia-nemo-curator",
+        "opendcai-dataflow",
+        "pymupdf-pymupdf",
+        "run-llama-liteparse",
+        "the-vibe-company-megaparse",
+        "watercrawl-watercrawl",
+        "xberg-io-xberg",
+        "yusufkaraaslan-skill-seekers",
+        "zipstack-unstract",
+        "google-magika",
+        "pdfmathtranslate-pdfmathtranslate"
       ]
     },
     {
@@ -272,7 +310,25 @@
         "eleutherai-pythia",
         "nvidia-nemo-nemotron",
         "ml-gsai-llada",
-        "hf-lablup-glm-5-2-nvfp4-dflash-ko"
+        "hf-lablup-glm-5-2-nvfp4-dflash-ko",
+        "albertan017-llm4decompile",
+        "beomi-koalpaca",
+        "deepseek-ai-deepseek-prover-v2",
+        "deepseek-ai-deepseek-v2",
+        "facebookresearch-blt",
+        "facebookresearch-mobilellm",
+        "jquesnelle-yarn",
+        "lillian039-elf",
+        "marin-community-marin",
+        "minimax-ai-minimax-m2",
+        "moonshotai-kimi-k3",
+        "openlm-research-open-llama",
+        "qwenlm-qwen-agentworld",
+        "stability-ai-stablelm",
+        "thudm-longwriter",
+        "weiboai-vibethinker",
+        "xiaomimimo-mimo",
+        "zai-org-glm-4"
       ]
     },
     {
@@ -311,7 +367,28 @@
         "pierotofy-opensplat",
         "lucidrains-vit-pytorch",
         "openvinotoolkit-open-model-zoo",
-        "opencv-opencv"
+        "opencv-opencv",
+        "allenai-olmocr",
+        "baidu-unlimited-ocr",
+        "bytedance-dolphin",
+        "casia-lmc-lab-anomalygpt",
+        "datalab-to-chandra",
+        "deepseek-ai-deepseek-ocr",
+        "facebookresearch-jepa",
+        "facebookresearch-sapiens",
+        "facebookresearch-vggt-omega",
+        "google-research-inksight",
+        "google-research-vision-transformer",
+        "hustvl-vim",
+        "maelic-relateanything",
+        "opendatalab-doclayout-yolo",
+        "robertknight-ocrs",
+        "roboflow-supervision",
+        "serengil-deepface",
+        "szymanowiczs-splatter-image",
+        "ucas-haoranwei-got-ocr2-0",
+        "ultralytics-yolov5",
+        "xinntao-real-esrgan"
       ]
     },
     {
@@ -333,7 +410,8 @@
         "hf-telepix-pixie-spell-v1-5-0-6b",
         "hf-telepix-pixie-glyph-v1-0",
         "tencent-wemm-embedding",
-        "stanford-futuredata-colbert"
+        "stanford-futuredata-colbert",
+        "anush008-fastembed-rs"
       ]
     },
     {
@@ -388,7 +466,54 @@
         "showlab-show-o",
         "qwenlm-qwen3-vl",
         "snakers4-silero-vad",
-        "modelscope-3d-speaker"
+        "modelscope-3d-speaker",
+        "ace-music-ace-music-v1-flash",
+        "ace-music-ace-step",
+        "baidu-unlimited-svg",
+        "bilibili-index-translate",
+        "black-forest-labs-flux2",
+        "buaacyw-meshanythingv2",
+        "character-ai-ovi",
+        "dlyuangod-tinygpt-v",
+        "fudan-generative-vision-hallo",
+        "gnobitab-instaflow",
+        "haoheliu-versatile-audio-super-resolution",
+        "hidream-ai-hidream-o1-image",
+        "higurashi-ai-haru",
+        "huggingface-nanovlm",
+        "ictnlp-llama-omni",
+        "jd-opensource-joyai-echo",
+        "jd-opensource-joyai-video-edit",
+        "k2-fsa-omnivoice",
+        "klingairesearch-liveportrait",
+        "magic-research-magic-animate",
+        "manycore-research-spatiallm",
+        "microsoft-trellis-2",
+        "minedojo-nitrogen",
+        "minimax-ai-minimax-h3",
+        "minimax-ai-minimax-music3",
+        "mlfoundations-open-flamingo",
+        "moorethreads-moore-animateanyone",
+        "multimodal-art-projection-yue",
+        "nari-labs-dia2",
+        "neuphonic-neutts",
+        "nvidia-cosmos",
+        "ofa-sys-one-peace",
+        "openai-shap-e",
+        "opengvlab-internvl",
+        "openmoss-moss-tts",
+        "openwam-official-openwam",
+        "picsart-ai-research-text2video-zero",
+        "pku-yuangroup-moe-llava",
+        "quentinfuxa-whisperlivekit",
+        "qwenaudio-thinksound",
+        "showlab-showui",
+        "stability-ai-stable-fast-3d",
+        "stability-ai-stablecascade",
+        "tencent-hunyuan-hunyuancustom",
+        "tencent-hunyuan-hunyuanworld-voyager",
+        "tencentarc-photomaker",
+        "zai-org-cogvideo"
       ]
     },
     {
@@ -406,7 +531,8 @@
         "amazon-science-chronos-forecasting",
         "winedarksea-autots",
         "ibm-granite-granite-tsfm",
-        "awslabs-gluonts"
+        "awslabs-gluonts",
+        "time-series-foundation-models-lag-llama"
       ]
     },
     {
@@ -419,7 +545,9 @@
         "nandhakishorm-laya",
         "mizorewww-laya-mlx",
         "mizorewww-laya-coreml",
-        "nokia-applied-research-anyjev"
+        "nokia-applied-research-anyjev",
+        "google-research-tabfm",
+        "realzachi-pg-jev"
       ]
     },
     {
@@ -430,7 +558,8 @@
       "order": 1,
       "tools": [
         "feast",
-        "hopsworks"
+        "hopsworks",
+        "airbnb-chronon"
       ]
     },
     {
@@ -441,7 +570,8 @@
       "order": 2,
       "tools": [
         "facebookresearch-hydra",
-        "polyaxon-polyaxon"
+        "polyaxon-polyaxon",
+        "gradio-app-trackio"
       ]
     },
     {
@@ -465,7 +595,19 @@
         "opennmt-ctranslate2",
         "z-lab-dflash",
         "dao-ailab-flash-attention",
-        "microsoft-bitnet"
+        "microsoft-bitnet",
+        "facebookincubator-aitemplate",
+        "fasterdecoding-medusa",
+        "hao-ai-lab-fastvideo",
+        "lightning-ai-lightning-thunder",
+        "luminal-ai-luminal",
+        "minimax-ai-mflashkv",
+        "moonshotai-flashkda",
+        "nvidia-cuda-tile",
+        "nvidia-cutile-python",
+        "pytorch-helion",
+        "tile-ai-tilert",
+        "zilliztech-gptcache"
       ]
     },
     {
@@ -481,7 +623,9 @@
         "gptq",
         "intel-neural-compressor",
         "yoshitomo-matsubara-torchdistill",
-        "nota-netspresso-pynetspresso"
+        "nota-netspresso-pynetspresso",
+        "shinmegamiboson-lookatmyquant",
+        "vainf-torch-pruning"
       ]
     },
     {
@@ -499,7 +643,8 @@
         "trl",
         "ludwig-ai-ludwig",
         "meta-pytorch-torchtune",
-        "huggingface-finetrainers"
+        "huggingface-finetrainers",
+        "artidoro-qlora"
       ]
     },
     {
@@ -514,7 +659,10 @@
         "nni",
         "autokeras",
         "meta-pytorch-botorch",
-        "microsoft-flaml"
+        "microsoft-flaml",
+        "gfo-project-gradient-free-optimizers",
+        "neulab-prompt2model",
+        "plexe-ai-plexe"
       ]
     },
     {
@@ -567,7 +715,10 @@
         "farama-foundation-vizdoom",
         "human-agent-society-reef",
         "huggingface-lerobot",
-        "primeintellect-ai-verifiers"
+        "primeintellect-ai-verifiers",
+        "khoomeik-llamagym",
+        "open-thought-reasoning-gym",
+        "openpipe-art"
       ]
     },
     {
@@ -684,7 +835,36 @@
         "patterns-ai-core-langchainrb",
         "bytedance-deer-flow",
         "qwenlm-qwen-agent",
-        "prefecthq-marvin"
+        "prefecthq-marvin",
+        "agent-field-agentfield",
+        "agentera-agently",
+        "alexzhang13-rlm",
+        "datapizza-labs-datapizza-ai",
+        "eyaltoledano-claude-task-master",
+        "google-agents-cli",
+        "greyhaven-ai-autocontext",
+        "hexo-ai-sia",
+        "hkuds-openharness",
+        "jackmpcollins-magentic",
+        "jetbrains-koog",
+        "lavague-ai-lavague",
+        "lemony-ai-cascadeflow",
+        "lupantech-agentflow",
+        "metaskills-experts",
+        "microsoft-tinytroupe",
+        "openai-swarm",
+        "pyspur-dev-pyspur",
+        "sentient-agi-roma",
+        "taskingai-taskingai",
+        "the-open-engine-zeroshot",
+        "weavemindai-weft",
+        "algorithmicsuperintelligence-openevolve",
+        "andrewyng-openworker",
+        "doorman11991-smallcode",
+        "minitap-ai-mobile-use",
+        "shroominic-codeinterpreter-api",
+        "smol-ai-developer",
+        "tinyhumansai-openhuman"
       ]
     },
     {
@@ -708,7 +888,11 @@
         "patoles-agent-flow",
         "traceloop-openllmetry",
         "arize-ai-phoenix",
-        "agenta-ai-agenta"
+        "agenta-ai-agenta",
+        "agentops-ai-tokencost",
+        "chirpz-ai-pandaprobe",
+        "future-agi-future-agi",
+        "langwatch-langwatch"
       ]
     },
     {
@@ -739,7 +923,15 @@
         "nvidia-ruler",
         "open-compass-vlmevalkit",
         "huggingface-lighteval",
-        "giskard-ai-giskard-oss"
+        "giskard-ai-giskard-oss",
+        "cvs-health-uqlm",
+        "ifixai-ai-ifixai",
+        "jackhopkins-factorio-learning-environment",
+        "mcpjam-inspector",
+        "plurai-ai-intellagent",
+        "sunblaze-ucb-cybergym",
+        "vllm-project-guidellm",
+        "minorjerry-webvoyager"
       ]
     },
     {
@@ -766,7 +958,46 @@
         "ag-ui-protocol-ag-ui",
         "oomol-lab-open-connector",
         "openai-openai-python",
-        "a2aproject-a2a-python"
+        "a2aproject-a2a-python",
+        "a2ui-project-a2ui",
+        "agent-network-protocol-agentnetworkprotocol",
+        "agentclientprotocol-agent-client-protocol",
+        "agentgateway-agentgateway",
+        "agentskills-agentskills",
+        "alibaba-page-agent",
+        "alumnium-hq-alumnium",
+        "browserbase-stagehand",
+        "crystaldba-postgres-mcp",
+        "cursortouch-windows-mcp",
+        "github-github-mcp-server",
+        "google-agentic-commerce-ap2",
+        "h4ckf0r0day-obscura",
+        "idosal-git-mcp",
+        "ifuryst-open-computer-use",
+        "insforge-insforge",
+        "iofficeai-officecli",
+        "jo-inc-camofox-browser",
+        "knockoutez-wigolo",
+        "lexmount-moli",
+        "lharries-whatsapp-mcp",
+        "mattt-imcp",
+        "mcp-use-mcp-use",
+        "morluto-rea",
+        "nangohq-nango",
+        "nottelabs-notte",
+        "openresponses-openresponses",
+        "reworkd-tarsier",
+        "skyvern-ai-skyvern",
+        "strukto-ai-mirage",
+        "tadata-org-fastapi-mcp",
+        "teng-lin-notebooklm-py",
+        "thesysdev-openui",
+        "trycua-cua",
+        "universal-commerce-protocol-ucp",
+        "vercel-labs-agent-browser",
+        "vercel-labs-agent-desktop",
+        "yjacquin-fast-mcp",
+        "editor-code-assistant-eca"
       ]
     },
     {
@@ -785,7 +1016,29 @@
         "stair-lab-kg-gen",
         "vectorize-io-hindsight",
         "getzep-graphiti",
-        "mempalace-mempalace"
+        "mempalace-mempalace",
+        "aiming-lab-simplemem",
+        "colbymchenry-codegraph",
+        "deusdata-codebase-memory-mcp",
+        "einsia-openchronicle",
+        "garrytan-gbrain",
+        "graphify-labs-graphify",
+        "kaelio-ktx",
+        "kayba-ai-agentic-context-engine",
+        "kingjulio8238-memary",
+        "langchain-ai-openwiki",
+        "memvid-memvid",
+        "nvidia-auto-ontology",
+        "rohitg00-agentmemory",
+        "screenpipe-screenpipe",
+        "supermemoryai-supermemory",
+        "tencentcloud-tencentdb-agent-memory",
+        "tirth8205-code-review-graph",
+        "tursodatabase-agentfs",
+        "vercel-labs-lat-md",
+        "yifanfeng97-hyper-extract",
+        "zilliztech-memsearch",
+        "zjunlp-lightmem"
       ]
     },
     {
@@ -807,7 +1060,21 @@
         "openspg-kag",
         "labring-fastgpt",
         "rag-web-ui-rag-web-ui",
-        "hkuds-rag-anything"
+        "hkuds-rag-anything",
+        "apecloud-aperag",
+        "cased-kit",
+        "circlemind-ai-fast-graphrag",
+        "devflowinc-trieve",
+        "gusye1234-nano-graphrag",
+        "postgresml-korvus",
+        "raphaelmansuy-edgequake",
+        "stanford-oval-storm",
+        "startrail-org-pixelrag",
+        "tencent-weknora",
+        "the-vibe-company-quivr",
+        "tobi-qmd",
+        "zilliztech-deep-searcher",
+        "learningcircuit-local-deep-research"
       ]
     },
     {
@@ -825,7 +1092,22 @@
         "eladlev-autoprompt",
         "linshenkx-prompt-optimizer",
         "promptslab-promptify",
-        "boundaryml-baml"
+        "boundaryml-baml",
+        "alishahryar1-free-claude-code",
+        "blockrunai-clawrouter",
+        "bricks-cloud-bricksllm",
+        "cheaper-inference-omniroute",
+        "headroomlabs-ai-headroom",
+        "lidge-jun-opencodex",
+        "microsoft-llmlingua",
+        "mozilla-ai-any-llm",
+        "musistudio-claude-code-router",
+        "open-compress-claw-compactor",
+        "tashfeenahmed-freellmapi",
+        "toon-format-toon",
+        "katanemo-plano",
+        "lm-sys-routellm",
+        "tamaratran-fast-jev-compaction"
       ]
     },
     {
@@ -848,7 +1130,19 @@
         "ubiquitouslearning-mllm",
         "k2-fsa-sherpa-onnx",
         "google-gemma-cpp",
-        "mlc-ai-web-llm"
+        "mlc-ai-web-llm",
+        "antirez-h3-c",
+        "drumih-turbo-fieldfare",
+        "fareedkhan-dev-kimi-k3-in-c",
+        "justvugg-colibri",
+        "localai-org-kimodo-cpp",
+        "luce-org-lucebox",
+        "niko1221-strata",
+        "sauravpanda-browserai",
+        "slvdev-esp32-ai",
+        "sqliteai-warp",
+        "vitoplantamura-onnxstream",
+        "yavorgivanov-sam-cpp"
       ]
     },
     {
@@ -880,7 +1174,16 @@
         "mini-sglang",
         "mostlygeek-llama-swap",
         "dphnai-sonar",
-        "mlrun-mlrun"
+        "mlrun-mlrun",
+        "deepseek-ai-deepinfer",
+        "evilsocket-cake",
+        "intentee-paddler",
+        "lemonade-sdk-lemonade",
+        "leptonai-leptonai",
+        "raullenchai-rapid-mlx",
+        "sgl-project-sglang-omni",
+        "superlinked-sie",
+        "tjake-jlama"
       ]
     },
     {
@@ -910,7 +1213,8 @@
         "qwersyk-newelle",
         "danny-avila-librechat",
         "thinkinaixyz-deepchat",
-        "a-ghorbani-pocketpal-ai"
+        "a-ghorbani-pocketpal-ai",
+        "ibelick-prompt-kit"
       ]
     },
     {
@@ -929,7 +1233,14 @@
         "open-sora",
         "mrnerf-lichtfeld-studio",
         "vladmandic-sdnext",
-        "bytedance-bernini"
+        "bytedance-bernini",
+        "absadiki-subsai",
+        "google-labs-code-stitch-sdk",
+        "heygen-com-hyperframes",
+        "jamiepine-voicebox",
+        "llmsresearch-paperbanana",
+        "microsoft-lida",
+        "presenton-presenton"
       ]
     },
     {
@@ -968,7 +1279,12 @@
         "arcinstitute-evo2",
         "microsoft-qlib",
         "tracecathq-tracecat",
-        "open-source-legal-cite"
+        "open-source-legal-cite",
+        "facebookresearch-universal-brain",
+        "google-deepmind-alphafold3",
+        "google-deepmind-alphagenome",
+        "opengeos-geoai",
+        "snap-stanford-biomni"
       ]
     },
     {
@@ -1038,7 +1354,11 @@
         "art",
         "vxcontrol-pentagi",
         "sunblaze-ucb-exploitgym",
-        "qdata-textattack"
+        "qdata-textattack",
+        "cisco-ai-defense-mcp-scanner",
+        "ethz-spylab-agentdojo",
+        "nvidia-skillspector",
+        "openai-codex-security"
       ]
     },
     {
@@ -1054,7 +1374,9 @@
         "microsoft-agent-governance-toolkit",
         "noamgat-lm-format-enforcer",
         "hf-collection-kakaocorp-kanana-safeguard-68215a02570de0e4d0c41eec",
-        "hf-collection-samsungsds-research-sguard"
+        "hf-collection-samsungsds-research-sguard",
+        "leochlon-hallbayes",
+        "onecli-onecli"
       ]
     },
     {
@@ -1067,7 +1389,9 @@
         "shap",
         "lime",
         "captum",
-        "interpret"
+        "interpret",
+        "anthropics-jacobian-lens",
+        "decoderesearch-circuit-tracer"
       ]
     },
     {
@@ -1091,7 +1415,8 @@
         "presidio",
         "diffprivlib",
         "tensorflow-privacy",
-        "meta-pytorch-opacus"
+        "meta-pytorch-opacus",
+        "openai-privacy-filter"
       ]
     },
     {

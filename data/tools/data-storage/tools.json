@@ -2386,6 +2386,41 @@
         "createdAt": "2020-04-03T16:01:17Z",
         "lastFetchAttempt": "2026-12-20T04:44:31.491Z"
       }
+    },
+    {
+      "id": "datalab-to-marker",
+      "name": "marker",
+      "description": "PDF를 빠르고 높은 정확도로 Markdown 및 JSON으로 변환하는 문서 처리 도구. 표·수식·코드·레이아웃을 보존하며 문서를 LLM/RAG 파이프라인에 적재할 수 있는 구조화 데이터로 추출함.",
+      "categoryId": "etl-workflow",
+      "moduleId": "data-storage",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/datalab-to/marker",
+      "koreanSupport": false,
+      "tags": [
+        "deep-learning",
+        "document-conversion",
+        "document-parsing",
+        "docx",
+        "epub",
+        "llm",
+        "markdown",
+        "ocr",
+        "optical-character-recognition",
+        "pdf",
+        "pdf-converter",
+        "pdf-parser",
+        "pdf-to-markdown",
+        "pptx",
+        "python",
+        "table-extraction"
+      ],
+      "meta": {
+        "stars": 41300,
+        "forks": 3009,
+        "lastUpdated": "2026-12-19T23:46:51Z",
+        "lastCommit": "2026-12-17T01:36:16Z",
+        "fetchedAt": "2026-12-20T04:53:47.480Z"
+      }
     }
   ]
 }

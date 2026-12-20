@@ -5938,6 +5938,31 @@
         "createdAt": "2024-06-24T18:36:22Z",
         "lastFetchAttempt": "2026-12-19T20:49:30.376Z"
       }
+    },
+    {
+      "id": "mostlygeek-llama-swap",
+      "name": "llama-swap",
+      "description": "llama.cpp·vLLM 등 OpenAI/Anthropic 호환 로컬 추론 서버 앞단에서 요청에 따라 모델을 자동으로 교체(스왑)·로드하는 경량 프록시로, 여러 모델을 단일 엔드포인트로 효율적으로 서빙합니다.",
+      "categoryId": "model-serving",
+      "moduleId": "platform-mlops",
+      "license": "MIT",
+      "githubUrl": "https://github.com/mostlygeek/llama-swap",
+      "koreanSupport": false,
+      "tags": [
+        "ai",
+        "golang",
+        "llama",
+        "llm",
+        "localllama",
+        "localllm"
+      ],
+      "meta": {
+        "stars": 6547,
+        "forks": 606,
+        "lastUpdated": "2026-12-19T22:22:20Z",
+        "lastCommit": "2026-12-20T01:41:02Z",
+        "fetchedAt": "2026-12-20T01:45:41.387Z"
+      }
     }
   ]
 }

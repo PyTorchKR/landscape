@@ -487,7 +487,8 @@
         "llama-factory",
         "trl",
         "ludwig-ai-ludwig",
-        "meta-pytorch-torchtune"
+        "meta-pytorch-torchtune",
+        "huggingface-finetrainers"
       ]
     },
     {

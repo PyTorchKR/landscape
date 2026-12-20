@@ -3616,6 +3616,33 @@
         "createdAt": "2026-08-31T01:39:18Z",
         "lastFetchAttempt": "2026-12-20T02:30:44.971Z"
       }
+    },
+    {
+      "id": "huggingface-finetrainers",
+      "name": "finetrainers",
+      "description": "디퓨전(diffusion) 모델을 확장 가능하고 메모리 효율적으로 학습·파인튜닝하기 위한 프레임워크 Finetrainers(HuggingFace). 비디오/이미지 생성 디퓨전 모델의 LoRA·풀 파인튜닝을 다양한 기법(메모리 최적화, 분산 학습)으로 지원합니다.",
+      "categoryId": "fine-tuning",
+      "moduleId": "training-inference",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/huggingface/finetrainers",
+      "koreanSupport": false,
+      "tags": [
+        "ai",
+        "art",
+        "artificial-intelligence",
+        "diffusers",
+        "diffusion",
+        "diffusion-models",
+        "pytorch",
+        "transformers"
+      ],
+      "meta": {
+        "stars": 1367,
+        "forks": 145,
+        "lastUpdated": "2026-12-16T13:15:56Z",
+        "lastCommit": "2026-09-23T12:32:42Z",
+        "fetchedAt": "2026-12-20T02:39:03.896Z"
+      }
     }
   ]
 }

@@ -2948,6 +2948,24 @@
         "createdAt": "2025-02-14T01:56:51Z",
         "lastFetchAttempt": "2026-12-20T01:57:22.741Z"
       }
+    },
+    {
+      "id": "a-ghorbani-pocketpal-ai",
+      "name": "pocketpal-ai",
+      "description": "언어 모델을 스마트폰에서 직접 실행하는 모바일 앱 PocketPal AI. 오프라인으로 단말 내(on-device)에서 로컬 LLM을 다운로드·추론·대화할 수 있게 하여, 인터넷 연결 없이 프라이빗한 모바일 AI 채팅을 제공합니다.",
+      "categoryId": "ai-chatbot",
+      "moduleId": "application-service",
+      "license": "MIT",
+      "githubUrl": "https://github.com/a-ghorbani/pocketpal-ai",
+      "koreanSupport": false,
+      "tags": [],
+      "meta": {
+        "stars": 10530,
+        "forks": 1324,
+        "lastUpdated": "2026-12-20T00:53:56Z",
+        "lastCommit": "2026-12-19T22:25:17Z",
+        "fetchedAt": "2026-12-20T02:10:29.340Z"
+      }
     }
   ]
 }

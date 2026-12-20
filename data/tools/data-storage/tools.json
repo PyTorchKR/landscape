@@ -2313,6 +2313,36 @@
         "createdAt": "2019-08-24T13:56:15Z",
         "lastFetchAttempt": "2026-12-20T03:04:00.071Z"
       }
+    },
+    {
+      "id": "vearch-vearch",
+      "name": "vearch",
+      "description": "AI-native 애플리케이션을 위한 분산 벡터 검색 시스템. 대규모 임베딩의 저장·인덱싱·유사도 검색을 분산 환경에서 처리하는 벡터 데이터베이스.",
+      "categoryId": "vector-db",
+      "moduleId": "data-storage",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/vearch/vearch",
+      "koreanSupport": false,
+      "tags": [
+        "ai-native",
+        "ai-native-database",
+        "cloud-native",
+        "document-retrieval",
+        "embeddings",
+        "hybrid-search",
+        "rag",
+        "retrieval-augmented-generation",
+        "vector-database",
+        "vector-search",
+        "vectors"
+      ],
+      "meta": {
+        "stars": 2334,
+        "forks": 365,
+        "lastUpdated": "2026-12-03T09:02:59Z",
+        "lastCommit": "2026-07-27T05:29:53Z",
+        "fetchedAt": "2026-12-20T03:13:28.444Z"
+      }
     }
   ]
 }

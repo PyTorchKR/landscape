@@ -6103,6 +6103,34 @@
         "createdAt": "2025-06-06T06:47:29Z",
         "lastFetchAttempt": "2026-12-20T07:30:47.183Z"
       }
+    },
+    {
+      "id": "prefecthq-marvin",
+      "name": "marvin",
+      "description": "Prefect가 만든 \"앰비언트 인텔리전스\" 라이브러리로, LLM을 일반 Python 함수처럼 활용해 분류·추출·구조화·에이전트 작업을 선언적으로 구성할 수 있습니다. 최신 버전은 에이전트·태스크 기반 워크플로우를 지원합니다.",
+      "categoryId": "agent-orchestration",
+      "moduleId": "platform-mlops",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/PrefectHQ/marvin",
+      "koreanSupport": false,
+      "tags": [
+        "agents",
+        "ai",
+        "ambient-ai",
+        "chatbots",
+        "gpt",
+        "llm",
+        "nli",
+        "python",
+        "structured-outputs"
+      ],
+      "meta": {
+        "stars": 6225,
+        "forks": 436,
+        "lastUpdated": "2026-12-19T09:31:59Z",
+        "lastCommit": "2026-12-15T14:11:58Z",
+        "fetchedAt": "2026-12-20T07:40:24.959Z"
+      }
     }
   ]
 }

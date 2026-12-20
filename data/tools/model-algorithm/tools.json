@@ -4471,6 +4471,40 @@
         "createdAt": "2023-02-27T22:56:45Z",
         "lastFetchAttempt": "2026-12-20T03:27:49.248Z"
       }
+    },
+    {
+      "id": "awslabs-gluonts",
+      "name": "gluonts",
+      "description": "Python 기반 확률적 시계열 모델링 라이브러리 GluonTS(AWS Labs). 딥러닝 기반 확률적 예측(probabilistic forecasting) 모델을 구축·학습·평가할 수 있는 컴포넌트(데이터셋, 모델, 평가 지표)를 제공하며, PyTorch 백엔드를 통해 다양한 SOTA 시계열 모델을 지원합니다.",
+      "categoryId": "time-series-model",
+      "moduleId": "model-algorithm",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/awslabs/gluonts",
+      "koreanSupport": false,
+      "tags": [
+        "artificial-intelligence",
+        "aws",
+        "data-science",
+        "deep-learning",
+        "forecasting",
+        "machine-learning",
+        "mxnet",
+        "neural-networks",
+        "pytorch",
+        "sagemaker",
+        "time-series",
+        "time-series-forecasting",
+        "time-series-prediction",
+        "timeseries",
+        "torch"
+      ],
+      "meta": {
+        "stars": 5274,
+        "forks": 851,
+        "lastUpdated": "2026-12-17T12:31:39Z",
+        "lastCommit": "2026-12-18T14:52:23Z",
+        "fetchedAt": "2026-12-20T03:36:02.771Z"
+      }
     }
   ]
 }

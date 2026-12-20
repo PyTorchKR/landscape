@@ -1037,6 +1037,24 @@
         "createdAt": "2026-03-09T16:59:42Z",
         "lastFetchAttempt": "2026-12-20T10:06:25.078Z"
       }
+    },
+    {
+      "id": "ai-openshell-openshell",
+      "name": "openshell",
+      "description": "AI 에이전트의 파일, 네트워크, 자격 증명 접근을 선언형 정책으로 제한하는 NVIDIA의 안전한 에이전트 샌드박스 런타임입니다.",
+      "categoryId": "container-orchestration",
+      "moduleId": "infra-computing",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/ai-openshell/openshell",
+      "koreanSupport": false,
+      "tags": [],
+      "meta": {
+        "stars": 22594,
+        "forks": 2203,
+        "lastUpdated": "2026-12-20T10:31:00Z",
+        "lastCommit": "2026-12-19T16:12:56Z",
+        "fetchedAt": "2026-12-20T10:34:00.838Z"
+      }
     }
   ]
 }

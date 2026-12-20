@@ -2974,6 +2974,34 @@
         "createdAt": "2024-08-25T08:14:11Z",
         "lastFetchAttempt": "2026-12-20T05:21:28.511Z"
       }
+    },
+    {
+      "id": "openhands-openhands",
+      "name": "OpenHands",
+      "description": "OpenHands(구 OpenDevin) — AI 기반 소프트웨어 개발 자율 에이전트 플랫폼. 코드 작성·수정, 명령 실행, 웹 브라우징, API 호출 등을 자율 수행하는 개발용 에이전트를 제공합니다. 원래 All-Hands-AI/OpenHands에서 OpenHands/OpenHands로 소유권 이전(이전 경로 리다이렉트).",
+      "categoryId": "autonomous-agent",
+      "moduleId": "application-service",
+      "license": "MIT",
+      "githubUrl": "https://github.com/OpenHands/OpenHands",
+      "koreanSupport": false,
+      "tags": [
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude-ai",
+        "cli",
+        "developer-tools",
+        "gpt",
+        "llm",
+        "openai"
+      ],
+      "meta": {
+        "stars": 95910,
+        "forks": 12908,
+        "lastUpdated": "2026-12-20T05:33:34Z",
+        "lastCommit": "2026-12-20T01:17:56Z",
+        "fetchedAt": "2026-12-20T05:34:31.631Z"
+      }
     }
   ]
 }

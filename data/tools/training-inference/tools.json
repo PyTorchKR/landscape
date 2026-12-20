@@ -3651,6 +3651,24 @@
         "createdAt": "2024-09-25T08:05:23Z",
         "lastFetchAttempt": "2026-12-20T02:43:22.691Z"
       }
+    },
+    {
+      "id": "huggingface-lerobot",
+      "name": "lerobot",
+      "description": "Hugging Face의 로보틱스용 엔드투엔드 학습 라이브러리. ACT·Diffusion Policy·VLA(Vision-Language-Action) 등 최신 로봇 정책 모델과 데이터셋, 학습·시뮬레이션 도구를 제공하여 로보틱스 AI 접근성을 높입니다.",
+      "categoryId": "reinforcement-learning",
+      "moduleId": "training-inference",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/huggingface/lerobot",
+      "koreanSupport": false,
+      "tags": [],
+      "meta": {
+        "stars": 29578,
+        "forks": 6295,
+        "lastUpdated": "2026-12-20T02:44:09Z",
+        "lastCommit": "2026-12-19T14:11:19Z",
+        "fetchedAt": "2026-12-20T03:02:07.519Z"
+      }
     }
   ]
 }

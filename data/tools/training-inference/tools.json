@@ -3764,6 +3764,24 @@
         "createdAt": "2019-02-13T21:13:59Z",
         "lastFetchAttempt": "2026-12-20T09:12:49.611Z"
       }
+    },
+    {
+      "id": "huggingface-candle",
+      "name": "candle",
+      "description": "Hugging Face가 개발한 Rust용 미니멀리스트 머신러닝 프레임워크로, 성능과 사용 편의성에 초점을 두어 서버리스 추론 및 경량 배포 환경에서 신경망 모델을 실행할 수 있게 합니다.",
+      "categoryId": "deep-learning-framework",
+      "moduleId": "training-inference",
+      "license": "Apache-2.0",
+      "githubUrl": "https://github.com/huggingface/candle",
+      "koreanSupport": false,
+      "tags": [],
+      "meta": {
+        "stars": 21575,
+        "forks": 1939,
+        "lastUpdated": "2026-12-20T03:36:36Z",
+        "lastCommit": "2026-12-17T12:10:04Z",
+        "fetchedAt": "2026-12-20T09:22:31.608Z"
+      }
     }
   ]
 }

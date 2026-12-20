@@ -620,7 +620,8 @@
         "sciml-modelingtoolkit-jl",
         "facebookresearch-fairseq2",
         "ggml-org-ggml",
-        "pyro-ppl-numpyro"
+        "pyro-ppl-numpyro",
+        "huggingface-candle"
       ]
     },
     {
